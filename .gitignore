@@ -11,6 +11,7 @@
 *.tar.gz
 *.tgz
 *.zip
+docs/
 # Generated work, models and feature stores.
 /artifacts/
 /prepared/

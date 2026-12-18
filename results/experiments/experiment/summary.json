@@ -1,0 +1,26 @@
+{
+  "identity_counts": {
+    "train": 60,
+    "val": 14,
+    "test": 33
+  },
+  "image_counts": {
+    "train": 1136,
+    "val": 239,
+    "test": 502
+  },
+  "role_counts": {
+    "test/gallery": 66,
+    "test/query": 436,
+    "train/train": 1136,
+    "val/gallery": 28,
+    "val/query": 211
+  },
+  "total_images": 1877,
+  "near_duplicate_candidates": 3,
+  "dhash_threshold": 4,
+  "exact_duplicate_check": "passed",
+  "identity_overlap_check": "passed",
+  "capture_session_check": "not available",
+  "next_step": "Review near_duplicate_candidates.csv and gallery_query_review.csv before training. Do not tune this split using model accuracy."
+}

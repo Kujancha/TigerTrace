@@ -1,0 +1,10 @@
+{
+  "capture_session_separation_verified": false,
+  "review_status": "pending_manual_review",
+  "limitations": [
+    "This is a custom evaluation split, not the official unlabeled competition test.",
+    "Identity disjointness follows official annotation IDs; no biological equivalence beyond those labels is inferred.",
+    "Capture session metadata was not provided. Gallery/query session separation is unverified.",
+    "dHash flags candidate near-duplicates only; it can miss burst frames and flag unrelated poses. Review manually."
+  ]
+}

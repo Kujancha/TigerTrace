@@ -1,0 +1,7317 @@
+[
+  {
+    "loss": "triplet_hard",
+    "seed": 42,
+    "filename": "004184.jpg",
+    "identity": "39",
+    "predicted": "30",
+    "rank": 3,
+    "ap": 0.175,
+    "top5": [
+      "30",
+      "259",
+      "39",
+      "12",
+      "253"
+    ],
+    "best_similarity": 0.6183679699897766,
+    "query_path": "labeled/tiger_039/004184.jpg",
+    "best_reference_path": "labeled/tiger_030/004988.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 42,
+    "filename": "004714.jpg",
+    "identity": "66",
+    "predicted": "69",
+    "rank": 4,
+    "ap": 0.26785714285714285,
+    "top5": [
+      "69",
+      "76",
+      "72",
+      "66",
+      "30"
+    ],
+    "best_similarity": 0.7330379486083984,
+    "query_path": "labeled/tiger_066/004714.jpg",
+    "best_reference_path": "labeled/tiger_069/003076.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 42,
+    "filename": "000785.jpg",
+    "identity": "69",
+    "predicted": "81",
+    "rank": 2,
+    "ap": 0.41666666666666663,
+    "top5": [
+      "81",
+      "69",
+      "66",
+      "76",
+      "39"
+    ],
+    "best_similarity": 0.6082327365875244,
+    "query_path": "labeled/tiger_069/000785.jpg",
+    "best_reference_path": "labeled/tiger_081/004331.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 42,
+    "filename": "000787.jpg",
+    "identity": "69",
+    "predicted": "66",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "66",
+      "69",
+      "81",
+      "76",
+      "72"
+    ],
+    "best_similarity": 0.6283705234527588,
+    "query_path": "labeled/tiger_069/000787.jpg",
+    "best_reference_path": "labeled/tiger_066/002336.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 42,
+    "filename": "001280.jpg",
+    "identity": "69",
+    "predicted": "81",
+    "rank": 2,
+    "ap": 0.5,
+    "top5": [
+      "81",
+      "69",
+      "76",
+      "66",
+      "90"
+    ],
+    "best_similarity": 0.6022028923034668,
+    "query_path": "labeled/tiger_069/001280.jpg",
+    "best_reference_path": "labeled/tiger_081/004331.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 42,
+    "filename": "000492.jpg",
+    "identity": "76",
+    "predicted": "66",
+    "rank": 3,
+    "ap": 0.29166666666666663,
+    "top5": [
+      "66",
+      "69",
+      "76",
+      "72",
+      "90"
+    ],
+    "best_similarity": 0.7807003259658813,
+    "query_path": "labeled/tiger_076/000492.jpg",
+    "best_reference_path": "labeled/tiger_066/001931.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 42,
+    "filename": "002447.jpg",
+    "identity": "76",
+    "predicted": "81",
+    "rank": 5,
+    "ap": 0.18253968253968253,
+    "top5": [
+      "81",
+      "90",
+      "69",
+      "198",
+      "76"
+    ],
+    "best_similarity": 0.4009060561656952,
+    "query_path": "labeled/tiger_076/002447.jpg",
+    "best_reference_path": "labeled/tiger_081/003397.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 42,
+    "filename": "004631.jpg",
+    "identity": "76",
+    "predicted": "66",
+    "rank": 3,
+    "ap": 0.325,
+    "top5": [
+      "66",
+      "69",
+      "76",
+      "72",
+      "81"
+    ],
+    "best_similarity": 0.6134883165359497,
+    "query_path": "labeled/tiger_076/004631.jpg",
+    "best_reference_path": "labeled/tiger_066/002336.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 42,
+    "filename": "002806.jpg",
+    "identity": "139",
+    "predicted": "151",
+    "rank": 2,
+    "ap": 0.41666666666666663,
+    "top5": [
+      "151",
+      "139",
+      "142",
+      "6",
+      "211"
+    ],
+    "best_similarity": 0.6960458755493164,
+    "query_path": "labeled/tiger_139/002806.jpg",
+    "best_reference_path": "labeled/tiger_151/002014.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 42,
+    "filename": "003021.jpg",
+    "identity": "175",
+    "predicted": "72",
+    "rank": 3,
+    "ap": 0.41666666666666663,
+    "top5": [
+      "72",
+      "0",
+      "175",
+      "267",
+      "6"
+    ],
+    "best_similarity": 0.3397600054740906,
+    "query_path": "labeled/tiger_175/003021.jpg",
+    "best_reference_path": "labeled/tiger_072/005094.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 42,
+    "filename": "002602.jpg",
+    "identity": "223",
+    "predicted": "195",
+    "rank": 3,
+    "ap": 0.29166666666666663,
+    "top5": [
+      "195",
+      "211",
+      "223",
+      "198",
+      "216"
+    ],
+    "best_similarity": 0.7824938893318176,
+    "query_path": "labeled/tiger_223/002602.jpg",
+    "best_reference_path": "labeled/tiger_195/000914.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 42,
+    "filename": "003135.jpg",
+    "identity": "223",
+    "predicted": "195",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "195",
+      "223",
+      "198",
+      "211",
+      "90"
+    ],
+    "best_similarity": 0.8563550114631653,
+    "query_path": "labeled/tiger_223/003135.jpg",
+    "best_reference_path": "labeled/tiger_195/000914.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 42,
+    "filename": "001483.jpg",
+    "identity": "244",
+    "predicted": "249",
+    "rank": 5,
+    "ap": 0.14215686274509803,
+    "top5": [
+      "249",
+      "139",
+      "175",
+      "142",
+      "244"
+    ],
+    "best_similarity": 0.4807770252227783,
+    "query_path": "labeled/tiger_244/001483.jpg",
+    "best_reference_path": "labeled/tiger_249/000339.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 42,
+    "filename": "003014.jpg",
+    "identity": "244",
+    "predicted": "139",
+    "rank": 3,
+    "ap": 0.25,
+    "top5": [
+      "139",
+      "249",
+      "244",
+      "253",
+      "142"
+    ],
+    "best_similarity": 0.4735412001609802,
+    "query_path": "labeled/tiger_244/003014.jpg",
+    "best_reference_path": "labeled/tiger_139/002230.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 42,
+    "filename": "003284.jpg",
+    "identity": "244",
+    "predicted": "249",
+    "rank": 2,
+    "ap": 0.2777777777777778,
+    "top5": [
+      "249",
+      "244",
+      "253",
+      "139",
+      "264"
+    ],
+    "best_similarity": 0.5944409966468811,
+    "query_path": "labeled/tiger_244/003284.jpg",
+    "best_reference_path": "labeled/tiger_249/004229.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 42,
+    "filename": "004354.jpg",
+    "identity": "244",
+    "predicted": "139",
+    "rank": 4,
+    "ap": 0.1875,
+    "top5": [
+      "139",
+      "142",
+      "249",
+      "244",
+      "151"
+    ],
+    "best_similarity": 0.4874521493911743,
+    "query_path": "labeled/tiger_244/004354.jpg",
+    "best_reference_path": "labeled/tiger_139/002230.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 42,
+    "filename": "004577.jpg",
+    "identity": "244",
+    "predicted": "249",
+    "rank": 2,
+    "ap": 0.26666666666666666,
+    "top5": [
+      "249",
+      "244",
+      "139",
+      "142",
+      "253"
+    ],
+    "best_similarity": 0.5298113226890564,
+    "query_path": "labeled/tiger_244/004577.jpg",
+    "best_reference_path": "labeled/tiger_249/004229.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 42,
+    "filename": "004630.jpg",
+    "identity": "244",
+    "predicted": "249",
+    "rank": 2,
+    "ap": 0.2037037037037037,
+    "top5": [
+      "249",
+      "244",
+      "34",
+      "43",
+      "139"
+    ],
+    "best_similarity": 0.5316345691680908,
+    "query_path": "labeled/tiger_244/004630.jpg",
+    "best_reference_path": "labeled/tiger_249/004229.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 42,
+    "filename": "004091.jpg",
+    "identity": "249",
+    "predicted": "264",
+    "rank": 4,
+    "ap": 0.22619047619047616,
+    "top5": [
+      "264",
+      "253",
+      "271",
+      "249",
+      "268"
+    ],
+    "best_similarity": 0.7183911800384521,
+    "query_path": "labeled/tiger_249/004091.jpg",
+    "best_reference_path": "labeled/tiger_264/003018.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 42,
+    "filename": "004595.jpg",
+    "identity": "249",
+    "predicted": "253",
+    "rank": 2,
+    "ap": 0.5,
+    "top5": [
+      "253",
+      "249",
+      "264",
+      "244",
+      "250"
+    ],
+    "best_similarity": 0.5858006477355957,
+    "query_path": "labeled/tiger_249/004595.jpg",
+    "best_reference_path": "labeled/tiger_253/004068.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 42,
+    "filename": "003657.jpg",
+    "identity": "250",
+    "predicted": "244",
+    "rank": 23,
+    "ap": 0.03392167677881963,
+    "top5": [
+      "244",
+      "6",
+      "238",
+      "259",
+      "90"
+    ],
+    "best_similarity": 0.5417788624763489,
+    "query_path": "labeled/tiger_250/003657.jpg",
+    "best_reference_path": "labeled/tiger_244/004084.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 42,
+    "filename": "002932.jpg",
+    "identity": "267",
+    "predicted": "268",
+    "rank": 6,
+    "ap": 0.15476190476190477,
+    "top5": [
+      "268",
+      "271",
+      "253",
+      "259",
+      "264"
+    ],
+    "best_similarity": 0.6277576684951782,
+    "query_path": "labeled/tiger_267/002932.jpg",
+    "best_reference_path": "labeled/tiger_268/002937.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 42,
+    "filename": "003679.jpg",
+    "identity": "267",
+    "predicted": "268",
+    "rank": 3,
+    "ap": 0.1625,
+    "top5": [
+      "268",
+      "271",
+      "267",
+      "264",
+      "259"
+    ],
+    "best_similarity": 0.7876137495040894,
+    "query_path": "labeled/tiger_267/003679.jpg",
+    "best_reference_path": "labeled/tiger_268/002937.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 42,
+    "filename": "004872.jpg",
+    "identity": "267",
+    "predicted": "268",
+    "rank": 3,
+    "ap": 0.20833333333333331,
+    "top5": [
+      "268",
+      "259",
+      "267",
+      "271",
+      "264"
+    ],
+    "best_similarity": 0.7464004158973694,
+    "query_path": "labeled/tiger_267/004872.jpg",
+    "best_reference_path": "labeled/tiger_268/002937.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 42,
+    "filename": "004883.jpg",
+    "identity": "267",
+    "predicted": "271",
+    "rank": 3,
+    "ap": 0.20512820512820512,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "244",
+      "259"
+    ],
+    "best_similarity": 0.7814373970031738,
+    "query_path": "labeled/tiger_267/004883.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 42,
+    "filename": "000033.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.41666666666666663,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "264",
+      "244"
+    ],
+    "best_similarity": 0.8939715027809143,
+    "query_path": "labeled/tiger_268/000033.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 42,
+    "filename": "000314.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "244",
+      "259"
+    ],
+    "best_similarity": 0.8757012486457825,
+    "query_path": "labeled/tiger_268/000314.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 42,
+    "filename": "001173.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.45,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "244",
+      "259"
+    ],
+    "best_similarity": 0.8760843873023987,
+    "query_path": "labeled/tiger_268/001173.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 42,
+    "filename": "001452.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "244",
+      "259"
+    ],
+    "best_similarity": 0.882405161857605,
+    "query_path": "labeled/tiger_268/001452.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 42,
+    "filename": "002180.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.45,
+    "top5": [
+      "271",
+      "268",
+      "244",
+      "267",
+      "259"
+    ],
+    "best_similarity": 0.7958967685699463,
+    "query_path": "labeled/tiger_268/002180.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 42,
+    "filename": "003621.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 3,
+    "ap": 0.325,
+    "top5": [
+      "271",
+      "267",
+      "268",
+      "244",
+      "259"
+    ],
+    "best_similarity": 0.8603471517562866,
+    "query_path": "labeled/tiger_268/003621.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 42,
+    "filename": "003906.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.41666666666666663,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "244",
+      "259"
+    ],
+    "best_similarity": 0.8425246477127075,
+    "query_path": "labeled/tiger_268/003906.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 42,
+    "filename": "004844.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 3,
+    "ap": 0.325,
+    "top5": [
+      "271",
+      "267",
+      "268",
+      "244",
+      "259"
+    ],
+    "best_similarity": 0.8757941126823425,
+    "query_path": "labeled/tiger_268/004844.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 42,
+    "filename": "005000.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "244",
+      "264"
+    ],
+    "best_similarity": 0.8502548933029175,
+    "query_path": "labeled/tiger_268/005000.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 42,
+    "filename": "001214.jpg",
+    "identity": "271",
+    "predicted": "259",
+    "rank": 6,
+    "ap": 0.1625,
+    "top5": [
+      "259",
+      "252",
+      "264",
+      "267",
+      "249"
+    ],
+    "best_similarity": 0.7737060785293579,
+    "query_path": "labeled/tiger_271/001214.jpg",
+    "best_reference_path": "labeled/tiger_259/004767.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 42,
+    "filename": "001451.jpg",
+    "identity": "271",
+    "predicted": "259",
+    "rank": 9,
+    "ap": 0.10096153846153846,
+    "top5": [
+      "259",
+      "252",
+      "267",
+      "264",
+      "250"
+    ],
+    "best_similarity": 0.7004779577255249,
+    "query_path": "labeled/tiger_271/001451.jpg",
+    "best_reference_path": "labeled/tiger_259/002231.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 42,
+    "filename": "002146.jpg",
+    "identity": "271",
+    "predicted": "268",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "268",
+      "271",
+      "259",
+      "244",
+      "253"
+    ],
+    "best_similarity": 0.8186209201812744,
+    "query_path": "labeled/tiger_271/002146.jpg",
+    "best_reference_path": "labeled/tiger_268/002937.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 42,
+    "filename": "003333.jpg",
+    "identity": "271",
+    "predicted": "259",
+    "rank": 13,
+    "ap": 0.06926406926406926,
+    "top5": [
+      "259",
+      "252",
+      "250",
+      "249",
+      "253"
+    ],
+    "best_similarity": 0.6989021301269531,
+    "query_path": "labeled/tiger_271/003333.jpg",
+    "best_reference_path": "labeled/tiger_259/004767.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 42,
+    "filename": "003859.jpg",
+    "identity": "271",
+    "predicted": "259",
+    "rank": 4,
+    "ap": 0.2111111111111111,
+    "top5": [
+      "259",
+      "268",
+      "252",
+      "271",
+      "264"
+    ],
+    "best_similarity": 0.7584457397460938,
+    "query_path": "labeled/tiger_271/003859.jpg",
+    "best_reference_path": "labeled/tiger_259/002231.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "004540.jpg",
+    "identity": "66",
+    "predicted": "69",
+    "rank": 3,
+    "ap": 0.26666666666666666,
+    "top5": [
+      "69",
+      "76",
+      "66",
+      "81",
+      "72"
+    ],
+    "best_similarity": 0.7575850486755371,
+    "query_path": "labeled/tiger_066/004540.jpg",
+    "best_reference_path": "labeled/tiger_069/002377.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "004714.jpg",
+    "identity": "66",
+    "predicted": "76",
+    "rank": 3,
+    "ap": 0.26666666666666666,
+    "top5": [
+      "76",
+      "69",
+      "66",
+      "72",
+      "90"
+    ],
+    "best_similarity": 0.669015645980835,
+    "query_path": "labeled/tiger_066/004714.jpg",
+    "best_reference_path": "labeled/tiger_076/002193.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "004758.jpg",
+    "identity": "66",
+    "predicted": "76",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "76",
+      "66",
+      "69",
+      "72",
+      "142"
+    ],
+    "best_similarity": 0.8052420616149902,
+    "query_path": "labeled/tiger_066/004758.jpg",
+    "best_reference_path": "labeled/tiger_076/002193.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "005003.jpg",
+    "identity": "66",
+    "predicted": "76",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "76",
+      "66",
+      "69",
+      "72",
+      "142"
+    ],
+    "best_similarity": 0.7089579105377197,
+    "query_path": "labeled/tiger_066/005003.jpg",
+    "best_reference_path": "labeled/tiger_076/002193.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "000144.jpg",
+    "identity": "69",
+    "predicted": "81",
+    "rank": 2,
+    "ap": 0.41666666666666663,
+    "top5": [
+      "81",
+      "69",
+      "76",
+      "90",
+      "66"
+    ],
+    "best_similarity": 0.7128099203109741,
+    "query_path": "labeled/tiger_069/000144.jpg",
+    "best_reference_path": "labeled/tiger_081/003397.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "000643.jpg",
+    "identity": "69",
+    "predicted": "81",
+    "rank": 2,
+    "ap": 0.5,
+    "top5": [
+      "81",
+      "69",
+      "76",
+      "253",
+      "244"
+    ],
+    "best_similarity": 0.6218108534812927,
+    "query_path": "labeled/tiger_069/000643.jpg",
+    "best_reference_path": "labeled/tiger_081/003397.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "000785.jpg",
+    "identity": "69",
+    "predicted": "81",
+    "rank": 2,
+    "ap": 0.41666666666666663,
+    "top5": [
+      "81",
+      "69",
+      "76",
+      "244",
+      "90"
+    ],
+    "best_similarity": 0.6982436180114746,
+    "query_path": "labeled/tiger_069/000785.jpg",
+    "best_reference_path": "labeled/tiger_081/003397.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "000787.jpg",
+    "identity": "69",
+    "predicted": "81",
+    "rank": 3,
+    "ap": 0.325,
+    "top5": [
+      "81",
+      "66",
+      "69",
+      "90",
+      "151"
+    ],
+    "best_similarity": 0.6236938238143921,
+    "query_path": "labeled/tiger_069/000787.jpg",
+    "best_reference_path": "labeled/tiger_081/004331.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "001280.jpg",
+    "identity": "69",
+    "predicted": "81",
+    "rank": 2,
+    "ap": 0.41666666666666663,
+    "top5": [
+      "81",
+      "69",
+      "244",
+      "76",
+      "253"
+    ],
+    "best_similarity": 0.6961628198623657,
+    "query_path": "labeled/tiger_069/001280.jpg",
+    "best_reference_path": "labeled/tiger_081/003397.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "001634.jpg",
+    "identity": "69",
+    "predicted": "81",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "81",
+      "69",
+      "76",
+      "244",
+      "253"
+    ],
+    "best_similarity": 0.6630020141601562,
+    "query_path": "labeled/tiger_069/001634.jpg",
+    "best_reference_path": "labeled/tiger_081/003397.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "003544.jpg",
+    "identity": "69",
+    "predicted": "81",
+    "rank": 2,
+    "ap": 0.41666666666666663,
+    "top5": [
+      "81",
+      "69",
+      "66",
+      "90",
+      "76"
+    ],
+    "best_similarity": 0.6346731185913086,
+    "query_path": "labeled/tiger_069/003544.jpg",
+    "best_reference_path": "labeled/tiger_081/003397.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "003721.jpg",
+    "identity": "69",
+    "predicted": "81",
+    "rank": 2,
+    "ap": 0.41666666666666663,
+    "top5": [
+      "81",
+      "69",
+      "244",
+      "76",
+      "253"
+    ],
+    "best_similarity": 0.7641388177871704,
+    "query_path": "labeled/tiger_069/003721.jpg",
+    "best_reference_path": "labeled/tiger_081/003397.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "002447.jpg",
+    "identity": "76",
+    "predicted": "81",
+    "rank": 6,
+    "ap": 0.12916666666666665,
+    "top5": [
+      "81",
+      "253",
+      "66",
+      "69",
+      "198"
+    ],
+    "best_similarity": 0.5908203125,
+    "query_path": "labeled/tiger_076/002447.jpg",
+    "best_reference_path": "labeled/tiger_081/004331.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "002806.jpg",
+    "identity": "139",
+    "predicted": "142",
+    "rank": 3,
+    "ap": 0.26666666666666666,
+    "top5": [
+      "142",
+      "151",
+      "139",
+      "72",
+      "66"
+    ],
+    "best_similarity": 0.798790693283081,
+    "query_path": "labeled/tiger_139/002806.jpg",
+    "best_reference_path": "labeled/tiger_142/004117.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "004102.jpg",
+    "identity": "142",
+    "predicted": "151",
+    "rank": 2,
+    "ap": 0.45,
+    "top5": [
+      "151",
+      "142",
+      "139",
+      "39",
+      "6"
+    ],
+    "best_similarity": 0.7138541340827942,
+    "query_path": "labeled/tiger_142/004102.jpg",
+    "best_reference_path": "labeled/tiger_151/002470.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "001359.jpg",
+    "identity": "175",
+    "predicted": "151",
+    "rank": 4,
+    "ap": 0.2361111111111111,
+    "top5": [
+      "151",
+      "142",
+      "66",
+      "175",
+      "139"
+    ],
+    "best_similarity": 0.3581709861755371,
+    "query_path": "labeled/tiger_175/001359.jpg",
+    "best_reference_path": "labeled/tiger_151/002014.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "003021.jpg",
+    "identity": "175",
+    "predicted": "267",
+    "rank": 11,
+    "ap": 0.10989010989010989,
+    "top5": [
+      "267",
+      "238",
+      "223",
+      "211",
+      "66"
+    ],
+    "best_similarity": 0.3437364399433136,
+    "query_path": "labeled/tiger_175/003021.jpg",
+    "best_reference_path": "labeled/tiger_267/002450.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "004496.jpg",
+    "identity": "223",
+    "predicted": "195",
+    "rank": 4,
+    "ap": 0.22619047619047616,
+    "top5": [
+      "195",
+      "198",
+      "211",
+      "223",
+      "43"
+    ],
+    "best_similarity": 0.7602276802062988,
+    "query_path": "labeled/tiger_223/004496.jpg",
+    "best_reference_path": "labeled/tiger_195/000914.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "001483.jpg",
+    "identity": "244",
+    "predicted": "249",
+    "rank": 9,
+    "ap": 0.06340579710144928,
+    "top5": [
+      "249",
+      "34",
+      "139",
+      "6",
+      "0"
+    ],
+    "best_similarity": 0.5849180817604065,
+    "query_path": "labeled/tiger_244/001483.jpg",
+    "best_reference_path": "labeled/tiger_249/004229.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "003014.jpg",
+    "identity": "244",
+    "predicted": "139",
+    "rank": 13,
+    "ap": 0.058333333333333334,
+    "top5": [
+      "139",
+      "249",
+      "250",
+      "6",
+      "253"
+    ],
+    "best_similarity": 0.5767900943756104,
+    "query_path": "labeled/tiger_244/003014.jpg",
+    "best_reference_path": "labeled/tiger_139/002230.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "003284.jpg",
+    "identity": "244",
+    "predicted": "249",
+    "rank": 3,
+    "ap": 0.12777777777777777,
+    "top5": [
+      "249",
+      "34",
+      "244",
+      "267",
+      "139"
+    ],
+    "best_similarity": 0.5986045598983765,
+    "query_path": "labeled/tiger_244/003284.jpg",
+    "best_reference_path": "labeled/tiger_249/004229.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "004354.jpg",
+    "identity": "244",
+    "predicted": "249",
+    "rank": 6,
+    "ap": 0.10897435897435898,
+    "top5": [
+      "249",
+      "139",
+      "6",
+      "34",
+      "253"
+    ],
+    "best_similarity": 0.5583517551422119,
+    "query_path": "labeled/tiger_244/004354.jpg",
+    "best_reference_path": "labeled/tiger_249/004229.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "004577.jpg",
+    "identity": "244",
+    "predicted": "249",
+    "rank": 8,
+    "ap": 0.08448275862068966,
+    "top5": [
+      "249",
+      "34",
+      "6",
+      "267",
+      "253"
+    ],
+    "best_similarity": 0.6017690896987915,
+    "query_path": "labeled/tiger_244/004577.jpg",
+    "best_reference_path": "labeled/tiger_249/004229.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "004630.jpg",
+    "identity": "244",
+    "predicted": "249",
+    "rank": 8,
+    "ap": 0.08258258258258258,
+    "top5": [
+      "249",
+      "34",
+      "267",
+      "253",
+      "6"
+    ],
+    "best_similarity": 0.5830543041229248,
+    "query_path": "labeled/tiger_244/004630.jpg",
+    "best_reference_path": "labeled/tiger_249/004229.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "000756.jpg",
+    "identity": "249",
+    "predicted": "264",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "264",
+      "249",
+      "267",
+      "253",
+      "244"
+    ],
+    "best_similarity": 0.626788854598999,
+    "query_path": "labeled/tiger_249/000756.jpg",
+    "best_reference_path": "labeled/tiger_264/003018.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "001621.jpg",
+    "identity": "249",
+    "predicted": "267",
+    "rank": 2,
+    "ap": 0.375,
+    "top5": [
+      "267",
+      "249",
+      "250",
+      "264",
+      "151"
+    ],
+    "best_similarity": 0.4847574234008789,
+    "query_path": "labeled/tiger_249/001621.jpg",
+    "best_reference_path": "labeled/tiger_267/002450.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "004091.jpg",
+    "identity": "249",
+    "predicted": "267",
+    "rank": 4,
+    "ap": 0.19642857142857142,
+    "top5": [
+      "267",
+      "264",
+      "244",
+      "249",
+      "250"
+    ],
+    "best_similarity": 0.663718581199646,
+    "query_path": "labeled/tiger_249/004091.jpg",
+    "best_reference_path": "labeled/tiger_267/002450.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "004611.jpg",
+    "identity": "249",
+    "predicted": "264",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "264",
+      "249",
+      "267",
+      "244",
+      "259"
+    ],
+    "best_similarity": 0.6848106980323792,
+    "query_path": "labeled/tiger_249/004611.jpg",
+    "best_reference_path": "labeled/tiger_264/003018.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "003657.jpg",
+    "identity": "250",
+    "predicted": "253",
+    "rank": 26,
+    "ap": 0.03285024154589372,
+    "top5": [
+      "253",
+      "238",
+      "244",
+      "267",
+      "81"
+    ],
+    "best_similarity": 0.6565881371498108,
+    "query_path": "labeled/tiger_250/003657.jpg",
+    "best_reference_path": "labeled/tiger_253/000607.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "000091.jpg",
+    "identity": "253",
+    "predicted": "244",
+    "rank": 2,
+    "ap": 0.45,
+    "top5": [
+      "244",
+      "253",
+      "81",
+      "268",
+      "252"
+    ],
+    "best_similarity": 0.5903292894363403,
+    "query_path": "labeled/tiger_253/000091.jpg",
+    "best_reference_path": "labeled/tiger_244/004084.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "000780.jpg",
+    "identity": "259",
+    "predicted": "252",
+    "rank": 4,
+    "ap": 0.25,
+    "top5": [
+      "252",
+      "244",
+      "264",
+      "259",
+      "249"
+    ],
+    "best_similarity": 0.688633382320404,
+    "query_path": "labeled/tiger_259/000780.jpg",
+    "best_reference_path": "labeled/tiger_252/001396.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "001027.jpg",
+    "identity": "259",
+    "predicted": "252",
+    "rank": 4,
+    "ap": 0.2111111111111111,
+    "top5": [
+      "252",
+      "264",
+      "249",
+      "259",
+      "267"
+    ],
+    "best_similarity": 0.6939066648483276,
+    "query_path": "labeled/tiger_259/001027.jpg",
+    "best_reference_path": "labeled/tiger_252/001396.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "002950.jpg",
+    "identity": "264",
+    "predicted": "267",
+    "rank": 3,
+    "ap": 0.25757575757575757,
+    "top5": [
+      "267",
+      "250",
+      "264",
+      "244",
+      "252"
+    ],
+    "best_similarity": 0.7368455529212952,
+    "query_path": "labeled/tiger_264/002950.jpg",
+    "best_reference_path": "labeled/tiger_267/001934.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "003370.jpg",
+    "identity": "264",
+    "predicted": "267",
+    "rank": 4,
+    "ap": 0.225,
+    "top5": [
+      "267",
+      "39",
+      "250",
+      "264",
+      "249"
+    ],
+    "best_similarity": 0.633170485496521,
+    "query_path": "labeled/tiger_264/003370.jpg",
+    "best_reference_path": "labeled/tiger_267/001934.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "004182.jpg",
+    "identity": "264",
+    "predicted": "250",
+    "rank": 3,
+    "ap": 0.26666666666666666,
+    "top5": [
+      "250",
+      "244",
+      "264",
+      "267",
+      "249"
+    ],
+    "best_similarity": 0.6438963413238525,
+    "query_path": "labeled/tiger_264/004182.jpg",
+    "best_reference_path": "labeled/tiger_250/001416.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "002855.jpg",
+    "identity": "267",
+    "predicted": "264",
+    "rank": 2,
+    "ap": 0.34090909090909094,
+    "top5": [
+      "264",
+      "267",
+      "271",
+      "268",
+      "244"
+    ],
+    "best_similarity": 0.7040917873382568,
+    "query_path": "labeled/tiger_267/002855.jpg",
+    "best_reference_path": "labeled/tiger_264/000083.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "002932.jpg",
+    "identity": "267",
+    "predicted": "252",
+    "rank": 3,
+    "ap": 0.22549019607843135,
+    "top5": [
+      "252",
+      "253",
+      "267",
+      "259",
+      "268"
+    ],
+    "best_similarity": 0.6652289628982544,
+    "query_path": "labeled/tiger_267/002932.jpg",
+    "best_reference_path": "labeled/tiger_252/005131.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "003679.jpg",
+    "identity": "267",
+    "predicted": "264",
+    "rank": 2,
+    "ap": 0.3611111111111111,
+    "top5": [
+      "264",
+      "267",
+      "271",
+      "244",
+      "268"
+    ],
+    "best_similarity": 0.7553510665893555,
+    "query_path": "labeled/tiger_267/003679.jpg",
+    "best_reference_path": "labeled/tiger_264/000083.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "004883.jpg",
+    "identity": "267",
+    "predicted": "268",
+    "rank": 2,
+    "ap": 0.34090909090909094,
+    "top5": [
+      "268",
+      "267",
+      "271",
+      "244",
+      "264"
+    ],
+    "best_similarity": 0.8305571675300598,
+    "query_path": "labeled/tiger_267/004883.jpg",
+    "best_reference_path": "labeled/tiger_268/004995.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "000033.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.3666666666666667,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "264",
+      "244"
+    ],
+    "best_similarity": 0.8205239772796631,
+    "query_path": "labeled/tiger_268/000033.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "000137.jpg",
+    "identity": "268",
+    "predicted": "267",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "267",
+      "268",
+      "271",
+      "244",
+      "259"
+    ],
+    "best_similarity": 0.6629005074501038,
+    "query_path": "labeled/tiger_268/000137.jpg",
+    "best_reference_path": "labeled/tiger_267/002450.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "002180.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.41666666666666663,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "244",
+      "264"
+    ],
+    "best_similarity": 0.7438130378723145,
+    "query_path": "labeled/tiger_268/002180.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "003621.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 3,
+    "ap": 0.25,
+    "top5": [
+      "271",
+      "267",
+      "268",
+      "264",
+      "244"
+    ],
+    "best_similarity": 0.8240393400192261,
+    "query_path": "labeled/tiger_268/003621.jpg",
+    "best_reference_path": "labeled/tiger_271/002776.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "003906.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.3666666666666667,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "244",
+      "264"
+    ],
+    "best_similarity": 0.8403735160827637,
+    "query_path": "labeled/tiger_268/003906.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "004194.jpg",
+    "identity": "268",
+    "predicted": "259",
+    "rank": 4,
+    "ap": 0.17142857142857143,
+    "top5": [
+      "259",
+      "252",
+      "267",
+      "268",
+      "264"
+    ],
+    "best_similarity": 0.648580014705658,
+    "query_path": "labeled/tiger_268/004194.jpg",
+    "best_reference_path": "labeled/tiger_259/004767.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "004844.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.30952380952380953,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "244",
+      "264"
+    ],
+    "best_similarity": 0.8304764628410339,
+    "query_path": "labeled/tiger_268/004844.jpg",
+    "best_reference_path": "labeled/tiger_271/002776.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "005000.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.3666666666666667,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "264",
+      "244"
+    ],
+    "best_similarity": 0.7923592329025269,
+    "query_path": "labeled/tiger_268/005000.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "001214.jpg",
+    "identity": "271",
+    "predicted": "252",
+    "rank": 14,
+    "ap": 0.06173913043478261,
+    "top5": [
+      "252",
+      "259",
+      "267",
+      "249",
+      "250"
+    ],
+    "best_similarity": 0.7241759896278381,
+    "query_path": "labeled/tiger_271/001214.jpg",
+    "best_reference_path": "labeled/tiger_252/001396.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "001451.jpg",
+    "identity": "271",
+    "predicted": "259",
+    "rank": 17,
+    "ap": 0.04949944382647386,
+    "top5": [
+      "259",
+      "267",
+      "252",
+      "249",
+      "250"
+    ],
+    "best_similarity": 0.7599530816078186,
+    "query_path": "labeled/tiger_271/001451.jpg",
+    "best_reference_path": "labeled/tiger_259/002231.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "002146.jpg",
+    "identity": "271",
+    "predicted": "268",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "268",
+      "271",
+      "259",
+      "252",
+      "267"
+    ],
+    "best_similarity": 0.7240215539932251,
+    "query_path": "labeled/tiger_271/002146.jpg",
+    "best_reference_path": "labeled/tiger_268/002937.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "003333.jpg",
+    "identity": "271",
+    "predicted": "259",
+    "rank": 16,
+    "ap": 0.04882154882154882,
+    "top5": [
+      "259",
+      "267",
+      "252",
+      "249",
+      "250"
+    ],
+    "best_similarity": 0.7685514092445374,
+    "query_path": "labeled/tiger_271/003333.jpg",
+    "best_reference_path": "labeled/tiger_259/004767.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 43,
+    "filename": "003859.jpg",
+    "identity": "271",
+    "predicted": "252",
+    "rank": 7,
+    "ap": 0.1111111111111111,
+    "top5": [
+      "252",
+      "259",
+      "268",
+      "249",
+      "253"
+    ],
+    "best_similarity": 0.636021614074707,
+    "query_path": "labeled/tiger_271/003859.jpg",
+    "best_reference_path": "labeled/tiger_252/005131.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "004421.jpg",
+    "identity": "34",
+    "predicted": "43",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "43",
+      "34",
+      "12",
+      "39",
+      "90"
+    ],
+    "best_similarity": 0.7059504985809326,
+    "query_path": "labeled/tiger_034/004421.jpg",
+    "best_reference_path": "labeled/tiger_043/001226.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "000025.jpg",
+    "identity": "66",
+    "predicted": "76",
+    "rank": 3,
+    "ap": 0.41666666666666663,
+    "top5": [
+      "76",
+      "72",
+      "66",
+      "69",
+      "151"
+    ],
+    "best_similarity": 0.8241336345672607,
+    "query_path": "labeled/tiger_066/000025.jpg",
+    "best_reference_path": "labeled/tiger_076/003655.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "004714.jpg",
+    "identity": "66",
+    "predicted": "76",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "76",
+      "66",
+      "69",
+      "72",
+      "81"
+    ],
+    "best_similarity": 0.736437201499939,
+    "query_path": "labeled/tiger_066/004714.jpg",
+    "best_reference_path": "labeled/tiger_076/003655.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "003544.jpg",
+    "identity": "69",
+    "predicted": "66",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "66",
+      "69",
+      "76",
+      "81",
+      "90"
+    ],
+    "best_similarity": 0.7380740642547607,
+    "query_path": "labeled/tiger_069/003544.jpg",
+    "best_reference_path": "labeled/tiger_066/002336.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "002447.jpg",
+    "identity": "76",
+    "predicted": "69",
+    "rank": 4,
+    "ap": 0.2361111111111111,
+    "top5": [
+      "69",
+      "81",
+      "66",
+      "76",
+      "90"
+    ],
+    "best_similarity": 0.7106690406799316,
+    "query_path": "labeled/tiger_076/002447.jpg",
+    "best_reference_path": "labeled/tiger_069/002377.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "003650.jpg",
+    "identity": "76",
+    "predicted": "72",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "72",
+      "76",
+      "66",
+      "69",
+      "151"
+    ],
+    "best_similarity": 0.7815146446228027,
+    "query_path": "labeled/tiger_076/003650.jpg",
+    "best_reference_path": "labeled/tiger_072/003630.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "003931.jpg",
+    "identity": "76",
+    "predicted": "66",
+    "rank": 2,
+    "ap": 0.5,
+    "top5": [
+      "66",
+      "76",
+      "69",
+      "72",
+      "81"
+    ],
+    "best_similarity": 0.8086352348327637,
+    "query_path": "labeled/tiger_076/003931.jpg",
+    "best_reference_path": "labeled/tiger_066/002336.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "004631.jpg",
+    "identity": "76",
+    "predicted": "66",
+    "rank": 2,
+    "ap": 0.41666666666666663,
+    "top5": [
+      "66",
+      "76",
+      "69",
+      "72",
+      "81"
+    ],
+    "best_similarity": 0.8377895355224609,
+    "query_path": "labeled/tiger_076/004631.jpg",
+    "best_reference_path": "labeled/tiger_066/002336.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "002806.jpg",
+    "identity": "139",
+    "predicted": "151",
+    "rank": 2,
+    "ap": 0.41666666666666663,
+    "top5": [
+      "151",
+      "139",
+      "142",
+      "250",
+      "39"
+    ],
+    "best_similarity": 0.839777946472168,
+    "query_path": "labeled/tiger_139/002806.jpg",
+    "best_reference_path": "labeled/tiger_151/002014.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "000707.jpg",
+    "identity": "142",
+    "predicted": "151",
+    "rank": 2,
+    "ap": 0.30952380952380953,
+    "top5": [
+      "151",
+      "142",
+      "139",
+      "72",
+      "66"
+    ],
+    "best_similarity": 0.6583041548728943,
+    "query_path": "labeled/tiger_142/000707.jpg",
+    "best_reference_path": "labeled/tiger_151/002014.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "002888.jpg",
+    "identity": "142",
+    "predicted": "151",
+    "rank": 2,
+    "ap": 0.41666666666666663,
+    "top5": [
+      "151",
+      "142",
+      "139",
+      "72",
+      "66"
+    ],
+    "best_similarity": 0.8338677883148193,
+    "query_path": "labeled/tiger_142/002888.jpg",
+    "best_reference_path": "labeled/tiger_151/002014.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "001824.jpg",
+    "identity": "175",
+    "predicted": "66",
+    "rank": 4,
+    "ap": 0.1875,
+    "top5": [
+      "66",
+      "151",
+      "39",
+      "175",
+      "264"
+    ],
+    "best_similarity": 0.4268723726272583,
+    "query_path": "labeled/tiger_175/001824.jpg",
+    "best_reference_path": "labeled/tiger_066/001931.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "004999.jpg",
+    "identity": "198",
+    "predicted": "195",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "195",
+      "198",
+      "211",
+      "223",
+      "216"
+    ],
+    "best_similarity": 0.8094282150268555,
+    "query_path": "labeled/tiger_198/004999.jpg",
+    "best_reference_path": "labeled/tiger_195/004233.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "000360.jpg",
+    "identity": "244",
+    "predicted": "268",
+    "rank": 2,
+    "ap": 0.2692307692307692,
+    "top5": [
+      "268",
+      "244",
+      "271",
+      "267",
+      "253"
+    ],
+    "best_similarity": 0.7942278981208801,
+    "query_path": "labeled/tiger_244/000360.jpg",
+    "best_reference_path": "labeled/tiger_268/004995.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "000782.jpg",
+    "identity": "244",
+    "predicted": "268",
+    "rank": 2,
+    "ap": 0.2672413793103448,
+    "top5": [
+      "268",
+      "244",
+      "271",
+      "267",
+      "264"
+    ],
+    "best_similarity": 0.8437082767486572,
+    "query_path": "labeled/tiger_244/000782.jpg",
+    "best_reference_path": "labeled/tiger_268/004995.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "001483.jpg",
+    "identity": "244",
+    "predicted": "249",
+    "rank": 10,
+    "ap": 0.09215686274509804,
+    "top5": [
+      "249",
+      "253",
+      "250",
+      "6",
+      "34"
+    ],
+    "best_similarity": 0.40571486949920654,
+    "query_path": "labeled/tiger_244/001483.jpg",
+    "best_reference_path": "labeled/tiger_249/000339.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "003014.jpg",
+    "identity": "244",
+    "predicted": "253",
+    "rank": 7,
+    "ap": 0.1388888888888889,
+    "top5": [
+      "253",
+      "249",
+      "250",
+      "6",
+      "81"
+    ],
+    "best_similarity": 0.599101185798645,
+    "query_path": "labeled/tiger_244/003014.jpg",
+    "best_reference_path": "labeled/tiger_253/004068.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "003284.jpg",
+    "identity": "244",
+    "predicted": "253",
+    "rank": 5,
+    "ap": 0.11513157894736842,
+    "top5": [
+      "253",
+      "249",
+      "250",
+      "6",
+      "244"
+    ],
+    "best_similarity": 0.5147030353546143,
+    "query_path": "labeled/tiger_244/003284.jpg",
+    "best_reference_path": "labeled/tiger_253/004068.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "004354.jpg",
+    "identity": "244",
+    "predicted": "253",
+    "rank": 6,
+    "ap": 0.10989010989010989,
+    "top5": [
+      "253",
+      "6",
+      "139",
+      "250",
+      "249"
+    ],
+    "best_similarity": 0.4348178505897522,
+    "query_path": "labeled/tiger_244/004354.jpg",
+    "best_reference_path": "labeled/tiger_253/004068.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "004577.jpg",
+    "identity": "244",
+    "predicted": "253",
+    "rank": 4,
+    "ap": 0.14583333333333331,
+    "top5": [
+      "253",
+      "249",
+      "6",
+      "244",
+      "250"
+    ],
+    "best_similarity": 0.4800453782081604,
+    "query_path": "labeled/tiger_244/004577.jpg",
+    "best_reference_path": "labeled/tiger_253/004068.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "004630.jpg",
+    "identity": "244",
+    "predicted": "249",
+    "rank": 9,
+    "ap": 0.07846153846153847,
+    "top5": [
+      "249",
+      "253",
+      "34",
+      "6",
+      "43"
+    ],
+    "best_similarity": 0.3784193992614746,
+    "query_path": "labeled/tiger_244/004630.jpg",
+    "best_reference_path": "labeled/tiger_249/004229.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "004091.jpg",
+    "identity": "249",
+    "predicted": "264",
+    "rank": 4,
+    "ap": 0.325,
+    "top5": [
+      "264",
+      "259",
+      "252",
+      "249",
+      "244"
+    ],
+    "best_similarity": 0.7053534388542175,
+    "query_path": "labeled/tiger_249/004091.jpg",
+    "best_reference_path": "labeled/tiger_264/003018.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "003657.jpg",
+    "identity": "250",
+    "predicted": "238",
+    "rank": 23,
+    "ap": 0.03399122807017543,
+    "top5": [
+      "238",
+      "6",
+      "198",
+      "253",
+      "195"
+    ],
+    "best_similarity": 0.3524033725261688,
+    "query_path": "labeled/tiger_250/003657.jpg",
+    "best_reference_path": "labeled/tiger_238/002957.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "000091.jpg",
+    "identity": "253",
+    "predicted": "244",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "244",
+      "253",
+      "81",
+      "252",
+      "175"
+    ],
+    "best_similarity": 0.6500509977340698,
+    "query_path": "labeled/tiger_253/000091.jpg",
+    "best_reference_path": "labeled/tiger_244/004084.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "001726.jpg",
+    "identity": "259",
+    "predicted": "252",
+    "rank": 2,
+    "ap": 0.41666666666666663,
+    "top5": [
+      "252",
+      "259",
+      "249",
+      "264",
+      "267"
+    ],
+    "best_similarity": 0.7699614763259888,
+    "query_path": "labeled/tiger_259/001726.jpg",
+    "best_reference_path": "labeled/tiger_252/001396.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "001470.jpg",
+    "identity": "267",
+    "predicted": "271",
+    "rank": 3,
+    "ap": 0.21666666666666667,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "244",
+      "264"
+    ],
+    "best_similarity": 0.7986217141151428,
+    "query_path": "labeled/tiger_267/001470.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "002855.jpg",
+    "identity": "267",
+    "predicted": "264",
+    "rank": 2,
+    "ap": 0.2976190476190476,
+    "top5": [
+      "264",
+      "267",
+      "268",
+      "271",
+      "259"
+    ],
+    "best_similarity": 0.786322832107544,
+    "query_path": "labeled/tiger_267/002855.jpg",
+    "best_reference_path": "labeled/tiger_264/000083.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "002964.jpg",
+    "identity": "267",
+    "predicted": "264",
+    "rank": 2,
+    "ap": 0.3088235294117647,
+    "top5": [
+      "264",
+      "267",
+      "271",
+      "252",
+      "268"
+    ],
+    "best_similarity": 0.7652796506881714,
+    "query_path": "labeled/tiger_267/002964.jpg",
+    "best_reference_path": "labeled/tiger_264/000083.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "004872.jpg",
+    "identity": "267",
+    "predicted": "264",
+    "rank": 2,
+    "ap": 0.22916666666666666,
+    "top5": [
+      "264",
+      "267",
+      "268",
+      "259",
+      "249"
+    ],
+    "best_similarity": 0.7615329623222351,
+    "query_path": "labeled/tiger_267/004872.jpg",
+    "best_reference_path": "labeled/tiger_264/000083.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "004883.jpg",
+    "identity": "267",
+    "predicted": "271",
+    "rank": 3,
+    "ap": 0.21428571428571427,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "244",
+      "264"
+    ],
+    "best_similarity": 0.8487095832824707,
+    "query_path": "labeled/tiger_267/004883.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "000033.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.3666666666666667,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "244",
+      "264"
+    ],
+    "best_similarity": 0.9015988707542419,
+    "query_path": "labeled/tiger_268/000033.jpg",
+    "best_reference_path": "labeled/tiger_271/002776.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "000314.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.5,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "244",
+      "264"
+    ],
+    "best_similarity": 0.8799055814743042,
+    "query_path": "labeled/tiger_268/000314.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "000409.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "244",
+      "264"
+    ],
+    "best_similarity": 0.8519399166107178,
+    "query_path": "labeled/tiger_268/000409.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "001452.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.45,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "264",
+      "244"
+    ],
+    "best_similarity": 0.850199818611145,
+    "query_path": "labeled/tiger_268/001452.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "002831.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.45,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "264",
+      "244"
+    ],
+    "best_similarity": 0.8441132307052612,
+    "query_path": "labeled/tiger_268/002831.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "003621.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 3,
+    "ap": 0.29166666666666663,
+    "top5": [
+      "271",
+      "267",
+      "268",
+      "244",
+      "264"
+    ],
+    "best_similarity": 0.8629281520843506,
+    "query_path": "labeled/tiger_268/003621.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "003906.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.3666666666666667,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "264",
+      "244"
+    ],
+    "best_similarity": 0.8370771408081055,
+    "query_path": "labeled/tiger_268/003906.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "005000.jpg",
+    "identity": "268",
+    "predicted": "267",
+    "rank": 3,
+    "ap": 0.325,
+    "top5": [
+      "267",
+      "271",
+      "268",
+      "244",
+      "264"
+    ],
+    "best_similarity": 0.8473753929138184,
+    "query_path": "labeled/tiger_268/005000.jpg",
+    "best_reference_path": "labeled/tiger_267/002450.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "001214.jpg",
+    "identity": "271",
+    "predicted": "252",
+    "rank": 10,
+    "ap": 0.07323232323232323,
+    "top5": [
+      "252",
+      "264",
+      "259",
+      "244",
+      "267"
+    ],
+    "best_similarity": 0.7915704846382141,
+    "query_path": "labeled/tiger_271/001214.jpg",
+    "best_reference_path": "labeled/tiger_252/001396.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "001451.jpg",
+    "identity": "271",
+    "predicted": "252",
+    "rank": 10,
+    "ap": 0.08834586466165413,
+    "top5": [
+      "252",
+      "259",
+      "244",
+      "267",
+      "264"
+    ],
+    "best_similarity": 0.800045907497406,
+    "query_path": "labeled/tiger_271/001451.jpg",
+    "best_reference_path": "labeled/tiger_252/005131.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "003333.jpg",
+    "identity": "271",
+    "predicted": "259",
+    "rank": 18,
+    "ap": 0.045928030303030304,
+    "top5": [
+      "259",
+      "252",
+      "30",
+      "264",
+      "249"
+    ],
+    "best_similarity": 0.8055944442749023,
+    "query_path": "labeled/tiger_271/003333.jpg",
+    "best_reference_path": "labeled/tiger_259/004767.jpg"
+  },
+  {
+    "loss": "triplet_hard",
+    "seed": 44,
+    "filename": "003859.jpg",
+    "identity": "271",
+    "predicted": "252",
+    "rank": 3,
+    "ap": 0.24285714285714285,
+    "top5": [
+      "252",
+      "259",
+      "271",
+      "267",
+      "268"
+    ],
+    "best_similarity": 0.7354855537414551,
+    "query_path": "labeled/tiger_271/003859.jpg",
+    "best_reference_path": "labeled/tiger_252/005131.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 42,
+    "filename": "004540.jpg",
+    "identity": "66",
+    "predicted": "69",
+    "rank": 3,
+    "ap": 0.3333333333333333,
+    "top5": [
+      "69",
+      "76",
+      "66",
+      "72",
+      "81"
+    ],
+    "best_similarity": 0.705843985080719,
+    "query_path": "labeled/tiger_066/004540.jpg",
+    "best_reference_path": "labeled/tiger_069/002377.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 42,
+    "filename": "004714.jpg",
+    "identity": "66",
+    "predicted": "76",
+    "rank": 4,
+    "ap": 0.22619047619047616,
+    "top5": [
+      "76",
+      "69",
+      "72",
+      "66",
+      "30"
+    ],
+    "best_similarity": 0.7025003433227539,
+    "query_path": "labeled/tiger_066/004714.jpg",
+    "best_reference_path": "labeled/tiger_076/003655.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 42,
+    "filename": "004758.jpg",
+    "identity": "66",
+    "predicted": "69",
+    "rank": 2,
+    "ap": 0.41666666666666663,
+    "top5": [
+      "69",
+      "66",
+      "76",
+      "72",
+      "30"
+    ],
+    "best_similarity": 0.7227043509483337,
+    "query_path": "labeled/tiger_066/004758.jpg",
+    "best_reference_path": "labeled/tiger_069/002377.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 42,
+    "filename": "000785.jpg",
+    "identity": "69",
+    "predicted": "81",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "81",
+      "69",
+      "66",
+      "76",
+      "211"
+    ],
+    "best_similarity": 0.5969922542572021,
+    "query_path": "labeled/tiger_069/000785.jpg",
+    "best_reference_path": "labeled/tiger_081/004331.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 42,
+    "filename": "000787.jpg",
+    "identity": "69",
+    "predicted": "81",
+    "rank": 3,
+    "ap": 0.325,
+    "top5": [
+      "81",
+      "66",
+      "69",
+      "76",
+      "211"
+    ],
+    "best_similarity": 0.6040613055229187,
+    "query_path": "labeled/tiger_069/000787.jpg",
+    "best_reference_path": "labeled/tiger_081/004331.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 42,
+    "filename": "001280.jpg",
+    "identity": "69",
+    "predicted": "81",
+    "rank": 2,
+    "ap": 0.41666666666666663,
+    "top5": [
+      "81",
+      "69",
+      "76",
+      "253",
+      "66"
+    ],
+    "best_similarity": 0.6255053877830505,
+    "query_path": "labeled/tiger_069/001280.jpg",
+    "best_reference_path": "labeled/tiger_081/004331.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 42,
+    "filename": "003544.jpg",
+    "identity": "69",
+    "predicted": "81",
+    "rank": 3,
+    "ap": 0.325,
+    "top5": [
+      "81",
+      "66",
+      "69",
+      "253",
+      "211"
+    ],
+    "best_similarity": 0.5139787197113037,
+    "query_path": "labeled/tiger_069/003544.jpg",
+    "best_reference_path": "labeled/tiger_081/004331.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 42,
+    "filename": "000492.jpg",
+    "identity": "76",
+    "predicted": "66",
+    "rank": 3,
+    "ap": 0.3333333333333333,
+    "top5": [
+      "66",
+      "69",
+      "76",
+      "72",
+      "267"
+    ],
+    "best_similarity": 0.7059390544891357,
+    "query_path": "labeled/tiger_076/000492.jpg",
+    "best_reference_path": "labeled/tiger_066/001931.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 42,
+    "filename": "002447.jpg",
+    "identity": "76",
+    "predicted": "81",
+    "rank": 10,
+    "ap": 0.10427807486631016,
+    "top5": [
+      "81",
+      "198",
+      "244",
+      "253",
+      "6"
+    ],
+    "best_similarity": 0.47790783643722534,
+    "query_path": "labeled/tiger_076/002447.jpg",
+    "best_reference_path": "labeled/tiger_081/003397.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 42,
+    "filename": "004631.jpg",
+    "identity": "76",
+    "predicted": "66",
+    "rank": 3,
+    "ap": 0.29166666666666663,
+    "top5": [
+      "66",
+      "69",
+      "76",
+      "72",
+      "81"
+    ],
+    "best_similarity": 0.639633059501648,
+    "query_path": "labeled/tiger_076/004631.jpg",
+    "best_reference_path": "labeled/tiger_066/002336.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 42,
+    "filename": "002806.jpg",
+    "identity": "139",
+    "predicted": "151",
+    "rank": 2,
+    "ap": 0.41666666666666663,
+    "top5": [
+      "151",
+      "139",
+      "142",
+      "211",
+      "66"
+    ],
+    "best_similarity": 0.6349335312843323,
+    "query_path": "labeled/tiger_139/002806.jpg",
+    "best_reference_path": "labeled/tiger_151/002014.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 42,
+    "filename": "001824.jpg",
+    "identity": "175",
+    "predicted": "0",
+    "rank": 2,
+    "ap": 0.3333333333333333,
+    "top5": [
+      "0",
+      "175",
+      "151",
+      "139",
+      "264"
+    ],
+    "best_similarity": 0.4124671220779419,
+    "query_path": "labeled/tiger_175/001824.jpg",
+    "best_reference_path": "labeled/tiger_000/000384.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 42,
+    "filename": "001444.jpg",
+    "identity": "223",
+    "predicted": "211",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "211",
+      "223",
+      "195",
+      "198",
+      "216"
+    ],
+    "best_similarity": 0.7547670602798462,
+    "query_path": "labeled/tiger_223/001444.jpg",
+    "best_reference_path": "labeled/tiger_211/001287.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 42,
+    "filename": "002602.jpg",
+    "identity": "223",
+    "predicted": "211",
+    "rank": 2,
+    "ap": 0.41666666666666663,
+    "top5": [
+      "211",
+      "223",
+      "195",
+      "198",
+      "6"
+    ],
+    "best_similarity": 0.7414718270301819,
+    "query_path": "labeled/tiger_223/002602.jpg",
+    "best_reference_path": "labeled/tiger_211/001287.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 42,
+    "filename": "001483.jpg",
+    "identity": "244",
+    "predicted": "34",
+    "rank": 16,
+    "ap": 0.04673913043478261,
+    "top5": [
+      "34",
+      "175",
+      "249",
+      "252",
+      "238"
+    ],
+    "best_similarity": 0.4131491184234619,
+    "query_path": "labeled/tiger_244/001483.jpg",
+    "best_reference_path": "labeled/tiger_034/002826.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 42,
+    "filename": "003014.jpg",
+    "identity": "244",
+    "predicted": "6",
+    "rank": 4,
+    "ap": 0.2159090909090909,
+    "top5": [
+      "6",
+      "249",
+      "139",
+      "244",
+      "43"
+    ],
+    "best_similarity": 0.3987986445426941,
+    "query_path": "labeled/tiger_244/003014.jpg",
+    "best_reference_path": "labeled/tiger_006/001668.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 42,
+    "filename": "003284.jpg",
+    "identity": "244",
+    "predicted": "249",
+    "rank": 3,
+    "ap": 0.19166666666666665,
+    "top5": [
+      "249",
+      "6",
+      "244",
+      "142",
+      "253"
+    ],
+    "best_similarity": 0.3919416666030884,
+    "query_path": "labeled/tiger_244/003284.jpg",
+    "best_reference_path": "labeled/tiger_249/000339.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 42,
+    "filename": "004354.jpg",
+    "identity": "244",
+    "predicted": "34",
+    "rank": 12,
+    "ap": 0.08834586466165413,
+    "top5": [
+      "34",
+      "142",
+      "139",
+      "249",
+      "6"
+    ],
+    "best_similarity": 0.38384950160980225,
+    "query_path": "labeled/tiger_244/004354.jpg",
+    "best_reference_path": "labeled/tiger_034/002826.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 42,
+    "filename": "004577.jpg",
+    "identity": "244",
+    "predicted": "249",
+    "rank": 7,
+    "ap": 0.1625,
+    "top5": [
+      "249",
+      "142",
+      "175",
+      "139",
+      "238"
+    ],
+    "best_similarity": 0.38179248571395874,
+    "query_path": "labeled/tiger_244/004577.jpg",
+    "best_reference_path": "labeled/tiger_249/004229.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 42,
+    "filename": "004630.jpg",
+    "identity": "244",
+    "predicted": "249",
+    "rank": 9,
+    "ap": 0.08391608391608392,
+    "top5": [
+      "249",
+      "238",
+      "34",
+      "0",
+      "6"
+    ],
+    "best_similarity": 0.5271649956703186,
+    "query_path": "labeled/tiger_244/004630.jpg",
+    "best_reference_path": "labeled/tiger_249/004229.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 42,
+    "filename": "004091.jpg",
+    "identity": "249",
+    "predicted": "264",
+    "rank": 3,
+    "ap": 0.30952380952380953,
+    "top5": [
+      "264",
+      "267",
+      "249",
+      "252",
+      "30"
+    ],
+    "best_similarity": 0.47785162925720215,
+    "query_path": "labeled/tiger_249/004091.jpg",
+    "best_reference_path": "labeled/tiger_264/003018.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 42,
+    "filename": "004595.jpg",
+    "identity": "249",
+    "predicted": "90",
+    "rank": 3,
+    "ap": 0.3666666666666667,
+    "top5": [
+      "90",
+      "244",
+      "249",
+      "264",
+      "267"
+    ],
+    "best_similarity": 0.4845878481864929,
+    "query_path": "labeled/tiger_249/004595.jpg",
+    "best_reference_path": "labeled/tiger_090/001769.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 42,
+    "filename": "003657.jpg",
+    "identity": "250",
+    "predicted": "211",
+    "rank": 33,
+    "ap": 0.024493705528188286,
+    "top5": [
+      "211",
+      "238",
+      "6",
+      "81",
+      "195"
+    ],
+    "best_similarity": 0.5533655881881714,
+    "query_path": "labeled/tiger_250/003657.jpg",
+    "best_reference_path": "labeled/tiger_211/001287.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 42,
+    "filename": "002950.jpg",
+    "identity": "264",
+    "predicted": "39",
+    "rank": 2,
+    "ap": 0.3088235294117647,
+    "top5": [
+      "39",
+      "264",
+      "30",
+      "259",
+      "249"
+    ],
+    "best_similarity": 0.6434131264686584,
+    "query_path": "labeled/tiger_264/002950.jpg",
+    "best_reference_path": "labeled/tiger_039/003002.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 42,
+    "filename": "003370.jpg",
+    "identity": "264",
+    "predicted": "39",
+    "rank": 2,
+    "ap": 0.3214285714285714,
+    "top5": [
+      "39",
+      "264",
+      "249",
+      "259",
+      "252"
+    ],
+    "best_similarity": 0.5366756319999695,
+    "query_path": "labeled/tiger_264/003370.jpg",
+    "best_reference_path": "labeled/tiger_039/003002.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 42,
+    "filename": "004182.jpg",
+    "identity": "264",
+    "predicted": "39",
+    "rank": 2,
+    "ap": 0.375,
+    "top5": [
+      "39",
+      "264",
+      "250",
+      "249",
+      "259"
+    ],
+    "best_similarity": 0.553013801574707,
+    "query_path": "labeled/tiger_264/004182.jpg",
+    "best_reference_path": "labeled/tiger_039/003002.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 42,
+    "filename": "002471.jpg",
+    "identity": "267",
+    "predicted": "252",
+    "rank": 2,
+    "ap": 0.41666666666666663,
+    "top5": [
+      "252",
+      "267",
+      "268",
+      "259",
+      "39"
+    ],
+    "best_similarity": 0.5362589359283447,
+    "query_path": "labeled/tiger_267/002471.jpg",
+    "best_reference_path": "labeled/tiger_252/005131.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 42,
+    "filename": "002932.jpg",
+    "identity": "267",
+    "predicted": "252",
+    "rank": 2,
+    "ap": 0.3611111111111111,
+    "top5": [
+      "252",
+      "267",
+      "268",
+      "253",
+      "30"
+    ],
+    "best_similarity": 0.5581504702568054,
+    "query_path": "labeled/tiger_267/002932.jpg",
+    "best_reference_path": "labeled/tiger_252/005131.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 42,
+    "filename": "004883.jpg",
+    "identity": "267",
+    "predicted": "268",
+    "rank": 3,
+    "ap": 0.1827956989247312,
+    "top5": [
+      "268",
+      "271",
+      "267",
+      "259",
+      "30"
+    ],
+    "best_similarity": 0.8198238611221313,
+    "query_path": "labeled/tiger_267/004883.jpg",
+    "best_reference_path": "labeled/tiger_268/004995.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 42,
+    "filename": "000033.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.41666666666666663,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "259",
+      "30"
+    ],
+    "best_similarity": 0.8358737230300903,
+    "query_path": "labeled/tiger_268/000033.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 42,
+    "filename": "000314.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.5,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "30",
+      "244"
+    ],
+    "best_similarity": 0.8151119947433472,
+    "query_path": "labeled/tiger_268/000314.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 42,
+    "filename": "003621.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.3666666666666667,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "244",
+      "259"
+    ],
+    "best_similarity": 0.7969728708267212,
+    "query_path": "labeled/tiger_268/003621.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 42,
+    "filename": "003906.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.3666666666666667,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "259",
+      "238"
+    ],
+    "best_similarity": 0.7696270942687988,
+    "query_path": "labeled/tiger_268/003906.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 42,
+    "filename": "004844.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.5,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "259",
+      "244"
+    ],
+    "best_similarity": 0.8148931264877319,
+    "query_path": "labeled/tiger_268/004844.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 42,
+    "filename": "005000.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.3333333333333333,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "244",
+      "259"
+    ],
+    "best_similarity": 0.8054631352424622,
+    "query_path": "labeled/tiger_268/005000.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 42,
+    "filename": "000324.jpg",
+    "identity": "271",
+    "predicted": "268",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "268",
+      "271",
+      "238",
+      "267",
+      "259"
+    ],
+    "best_similarity": 0.8033920526504517,
+    "query_path": "labeled/tiger_271/000324.jpg",
+    "best_reference_path": "labeled/tiger_268/004995.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 42,
+    "filename": "001214.jpg",
+    "identity": "271",
+    "predicted": "259",
+    "rank": 6,
+    "ap": 0.14646464646464646,
+    "top5": [
+      "259",
+      "252",
+      "264",
+      "267",
+      "249"
+    ],
+    "best_similarity": 0.6855993866920471,
+    "query_path": "labeled/tiger_271/001214.jpg",
+    "best_reference_path": "labeled/tiger_259/004767.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 42,
+    "filename": "001451.jpg",
+    "identity": "271",
+    "predicted": "252",
+    "rank": 11,
+    "ap": 0.061669829222011384,
+    "top5": [
+      "252",
+      "259",
+      "267",
+      "39",
+      "268"
+    ],
+    "best_similarity": 0.6612155437469482,
+    "query_path": "labeled/tiger_271/001451.jpg",
+    "best_reference_path": "labeled/tiger_252/005131.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 42,
+    "filename": "003333.jpg",
+    "identity": "271",
+    "predicted": "259",
+    "rank": 19,
+    "ap": 0.043156059285091544,
+    "top5": [
+      "259",
+      "252",
+      "249",
+      "195",
+      "0"
+    ],
+    "best_similarity": 0.7098002433776855,
+    "query_path": "labeled/tiger_271/003333.jpg",
+    "best_reference_path": "labeled/tiger_259/004767.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 42,
+    "filename": "003859.jpg",
+    "identity": "271",
+    "predicted": "252",
+    "rank": 7,
+    "ap": 0.13247863247863248,
+    "top5": [
+      "252",
+      "259",
+      "268",
+      "267",
+      "30"
+    ],
+    "best_similarity": 0.6561939716339111,
+    "query_path": "labeled/tiger_271/003859.jpg",
+    "best_reference_path": "labeled/tiger_252/005131.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "004540.jpg",
+    "identity": "66",
+    "predicted": "76",
+    "rank": 3,
+    "ap": 0.29166666666666663,
+    "top5": [
+      "76",
+      "69",
+      "66",
+      "72",
+      "253"
+    ],
+    "best_similarity": 0.6993237733840942,
+    "query_path": "labeled/tiger_066/004540.jpg",
+    "best_reference_path": "labeled/tiger_076/002193.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "004714.jpg",
+    "identity": "66",
+    "predicted": "76",
+    "rank": 3,
+    "ap": 0.325,
+    "top5": [
+      "76",
+      "69",
+      "66",
+      "72",
+      "249"
+    ],
+    "best_similarity": 0.6001006364822388,
+    "query_path": "labeled/tiger_066/004714.jpg",
+    "best_reference_path": "labeled/tiger_076/002193.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "004758.jpg",
+    "identity": "66",
+    "predicted": "76",
+    "rank": 3,
+    "ap": 0.3333333333333333,
+    "top5": [
+      "76",
+      "69",
+      "66",
+      "72",
+      "30"
+    ],
+    "best_similarity": 0.7346411943435669,
+    "query_path": "labeled/tiger_066/004758.jpg",
+    "best_reference_path": "labeled/tiger_076/002193.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "005003.jpg",
+    "identity": "66",
+    "predicted": "76",
+    "rank": 4,
+    "ap": 0.225,
+    "top5": [
+      "76",
+      "69",
+      "72",
+      "66",
+      "30"
+    ],
+    "best_similarity": 0.6131027936935425,
+    "query_path": "labeled/tiger_066/005003.jpg",
+    "best_reference_path": "labeled/tiger_076/002193.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "000144.jpg",
+    "identity": "69",
+    "predicted": "81",
+    "rank": 3,
+    "ap": 0.3666666666666667,
+    "top5": [
+      "81",
+      "66",
+      "69",
+      "253",
+      "76"
+    ],
+    "best_similarity": 0.48539793491363525,
+    "query_path": "labeled/tiger_069/000144.jpg",
+    "best_reference_path": "labeled/tiger_081/004331.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "000574.jpg",
+    "identity": "69",
+    "predicted": "76",
+    "rank": 2,
+    "ap": 0.5,
+    "top5": [
+      "76",
+      "69",
+      "253",
+      "66",
+      "72"
+    ],
+    "best_similarity": 0.5336875915527344,
+    "query_path": "labeled/tiger_069/000574.jpg",
+    "best_reference_path": "labeled/tiger_076/003655.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "000785.jpg",
+    "identity": "69",
+    "predicted": "66",
+    "rank": 4,
+    "ap": 0.225,
+    "top5": [
+      "66",
+      "249",
+      "139",
+      "69",
+      "253"
+    ],
+    "best_similarity": 0.5909626483917236,
+    "query_path": "labeled/tiger_069/000785.jpg",
+    "best_reference_path": "labeled/tiger_066/002336.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "000787.jpg",
+    "identity": "69",
+    "predicted": "66",
+    "rank": 8,
+    "ap": 0.07107843137254902,
+    "top5": [
+      "66",
+      "139",
+      "249",
+      "6",
+      "81"
+    ],
+    "best_similarity": 0.672197699546814,
+    "query_path": "labeled/tiger_069/000787.jpg",
+    "best_reference_path": "labeled/tiger_066/002336.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "001280.jpg",
+    "identity": "69",
+    "predicted": "249",
+    "rank": 5,
+    "ap": 0.22619047619047616,
+    "top5": [
+      "249",
+      "244",
+      "253",
+      "66",
+      "69"
+    ],
+    "best_similarity": 0.4782460033893585,
+    "query_path": "labeled/tiger_069/001280.jpg",
+    "best_reference_path": "labeled/tiger_249/000339.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "001634.jpg",
+    "identity": "69",
+    "predicted": "76",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "76",
+      "69",
+      "66",
+      "253",
+      "72"
+    ],
+    "best_similarity": 0.5431307554244995,
+    "query_path": "labeled/tiger_069/001634.jpg",
+    "best_reference_path": "labeled/tiger_076/003655.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "003544.jpg",
+    "identity": "69",
+    "predicted": "66",
+    "rank": 7,
+    "ap": 0.1111111111111111,
+    "top5": [
+      "66",
+      "249",
+      "250",
+      "139",
+      "253"
+    ],
+    "best_similarity": 0.6114994287490845,
+    "query_path": "labeled/tiger_069/003544.jpg",
+    "best_reference_path": "labeled/tiger_066/002336.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "002447.jpg",
+    "identity": "76",
+    "predicted": "6",
+    "rank": 13,
+    "ap": 0.07289002557544758,
+    "top5": [
+      "6",
+      "244",
+      "142",
+      "223",
+      "253"
+    ],
+    "best_similarity": 0.46703973412513733,
+    "query_path": "labeled/tiger_076/002447.jpg",
+    "best_reference_path": "labeled/tiger_006/001668.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "003931.jpg",
+    "identity": "76",
+    "predicted": "69",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "69",
+      "76",
+      "81",
+      "66",
+      "72"
+    ],
+    "best_similarity": 0.5202382802963257,
+    "query_path": "labeled/tiger_076/003931.jpg",
+    "best_reference_path": "labeled/tiger_069/003076.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "002806.jpg",
+    "identity": "139",
+    "predicted": "142",
+    "rank": 3,
+    "ap": 0.29166666666666663,
+    "top5": [
+      "142",
+      "151",
+      "139",
+      "66",
+      "250"
+    ],
+    "best_similarity": 0.7619678974151611,
+    "query_path": "labeled/tiger_139/002806.jpg",
+    "best_reference_path": "labeled/tiger_142/000473.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "000707.jpg",
+    "identity": "142",
+    "predicted": "72",
+    "rank": 2,
+    "ap": 0.35,
+    "top5": [
+      "72",
+      "142",
+      "151",
+      "264",
+      "267"
+    ],
+    "best_similarity": 0.5256593227386475,
+    "query_path": "labeled/tiger_142/000707.jpg",
+    "best_reference_path": "labeled/tiger_072/005094.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "004285.jpg",
+    "identity": "151",
+    "predicted": "139",
+    "rank": 2,
+    "ap": 0.5,
+    "top5": [
+      "139",
+      "151",
+      "142",
+      "249",
+      "66"
+    ],
+    "best_similarity": 0.7031669616699219,
+    "query_path": "labeled/tiger_151/004285.jpg",
+    "best_reference_path": "labeled/tiger_139/002230.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "001359.jpg",
+    "identity": "175",
+    "predicted": "6",
+    "rank": 3,
+    "ap": 0.30952380952380953,
+    "top5": [
+      "6",
+      "249",
+      "175",
+      "267",
+      "139"
+    ],
+    "best_similarity": 0.5540373921394348,
+    "query_path": "labeled/tiger_175/001359.jpg",
+    "best_reference_path": "labeled/tiger_006/001668.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "003021.jpg",
+    "identity": "175",
+    "predicted": "267",
+    "rank": 14,
+    "ap": 0.06728778467908902,
+    "top5": [
+      "267",
+      "6",
+      "252",
+      "253",
+      "259"
+    ],
+    "best_similarity": 0.6198079586029053,
+    "query_path": "labeled/tiger_175/003021.jpg",
+    "best_reference_path": "labeled/tiger_267/002450.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "001483.jpg",
+    "identity": "244",
+    "predicted": "249",
+    "rank": 4,
+    "ap": 0.2111111111111111,
+    "top5": [
+      "249",
+      "139",
+      "151",
+      "244",
+      "34"
+    ],
+    "best_similarity": 0.5645567178726196,
+    "query_path": "labeled/tiger_244/001483.jpg",
+    "best_reference_path": "labeled/tiger_249/004229.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "003014.jpg",
+    "identity": "244",
+    "predicted": "139",
+    "rank": 4,
+    "ap": 0.26785714285714285,
+    "top5": [
+      "139",
+      "249",
+      "253",
+      "244",
+      "6"
+    ],
+    "best_similarity": 0.6385910511016846,
+    "query_path": "labeled/tiger_244/003014.jpg",
+    "best_reference_path": "labeled/tiger_139/002230.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "003284.jpg",
+    "identity": "244",
+    "predicted": "249",
+    "rank": 2,
+    "ap": 0.45,
+    "top5": [
+      "249",
+      "244",
+      "253",
+      "264",
+      "238"
+    ],
+    "best_similarity": 0.6138540506362915,
+    "query_path": "labeled/tiger_244/003284.jpg",
+    "best_reference_path": "labeled/tiger_249/000339.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "004354.jpg",
+    "identity": "244",
+    "predicted": "139",
+    "rank": 4,
+    "ap": 0.325,
+    "top5": [
+      "139",
+      "253",
+      "249",
+      "244",
+      "6"
+    ],
+    "best_similarity": 0.606155276298523,
+    "query_path": "labeled/tiger_244/004354.jpg",
+    "best_reference_path": "labeled/tiger_139/002230.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "004577.jpg",
+    "identity": "244",
+    "predicted": "249",
+    "rank": 2,
+    "ap": 0.5,
+    "top5": [
+      "249",
+      "244",
+      "151",
+      "271",
+      "253"
+    ],
+    "best_similarity": 0.5817145109176636,
+    "query_path": "labeled/tiger_244/004577.jpg",
+    "best_reference_path": "labeled/tiger_249/004229.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "004630.jpg",
+    "identity": "244",
+    "predicted": "249",
+    "rank": 2,
+    "ap": 0.20512820512820512,
+    "top5": [
+      "249",
+      "244",
+      "264",
+      "238",
+      "139"
+    ],
+    "best_similarity": 0.6363736391067505,
+    "query_path": "labeled/tiger_244/004630.jpg",
+    "best_reference_path": "labeled/tiger_249/004229.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "004091.jpg",
+    "identity": "249",
+    "predicted": "267",
+    "rank": 2,
+    "ap": 0.35,
+    "top5": [
+      "267",
+      "249",
+      "244",
+      "264",
+      "259"
+    ],
+    "best_similarity": 0.6418331265449524,
+    "query_path": "labeled/tiger_249/004091.jpg",
+    "best_reference_path": "labeled/tiger_267/002450.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "003657.jpg",
+    "identity": "250",
+    "predicted": "238",
+    "rank": 12,
+    "ap": 0.06941176470588235,
+    "top5": [
+      "238",
+      "253",
+      "244",
+      "211",
+      "252"
+    ],
+    "best_similarity": 0.6057150363922119,
+    "query_path": "labeled/tiger_250/003657.jpg",
+    "best_reference_path": "labeled/tiger_238/004727.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "000780.jpg",
+    "identity": "259",
+    "predicted": "249",
+    "rank": 3,
+    "ap": 0.3333333333333333,
+    "top5": [
+      "249",
+      "252",
+      "259",
+      "250",
+      "264"
+    ],
+    "best_similarity": 0.7462977170944214,
+    "query_path": "labeled/tiger_259/000780.jpg",
+    "best_reference_path": "labeled/tiger_249/000339.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "001027.jpg",
+    "identity": "259",
+    "predicted": "249",
+    "rank": 2,
+    "ap": 0.45,
+    "top5": [
+      "249",
+      "259",
+      "252",
+      "264",
+      "267"
+    ],
+    "best_similarity": 0.7627447843551636,
+    "query_path": "labeled/tiger_259/001027.jpg",
+    "best_reference_path": "labeled/tiger_249/000339.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "002950.jpg",
+    "identity": "264",
+    "predicted": "250",
+    "rank": 3,
+    "ap": 0.3666666666666667,
+    "top5": [
+      "250",
+      "267",
+      "264",
+      "249",
+      "244"
+    ],
+    "best_similarity": 0.6454232335090637,
+    "query_path": "labeled/tiger_264/002950.jpg",
+    "best_reference_path": "labeled/tiger_250/001416.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "002855.jpg",
+    "identity": "267",
+    "predicted": "264",
+    "rank": 2,
+    "ap": 0.27380952380952384,
+    "top5": [
+      "264",
+      "267",
+      "271",
+      "238",
+      "268"
+    ],
+    "best_similarity": 0.706179141998291,
+    "query_path": "labeled/tiger_267/002855.jpg",
+    "best_reference_path": "labeled/tiger_264/000083.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "003679.jpg",
+    "identity": "267",
+    "predicted": "264",
+    "rank": 2,
+    "ap": 0.2777777777777778,
+    "top5": [
+      "264",
+      "267",
+      "259",
+      "249",
+      "271"
+    ],
+    "best_similarity": 0.8023719191551208,
+    "query_path": "labeled/tiger_267/003679.jpg",
+    "best_reference_path": "labeled/tiger_264/000083.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "004872.jpg",
+    "identity": "267",
+    "predicted": "264",
+    "rank": 2,
+    "ap": 0.27325581395348836,
+    "top5": [
+      "264",
+      "267",
+      "271",
+      "259",
+      "268"
+    ],
+    "best_similarity": 0.7381066083908081,
+    "query_path": "labeled/tiger_267/004872.jpg",
+    "best_reference_path": "labeled/tiger_264/000083.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "004883.jpg",
+    "identity": "267",
+    "predicted": "271",
+    "rank": 3,
+    "ap": 0.19166666666666665,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "244",
+      "249"
+    ],
+    "best_similarity": 0.8293595314025879,
+    "query_path": "labeled/tiger_267/004883.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "000033.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.41666666666666663,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "264",
+      "244"
+    ],
+    "best_similarity": 0.8386443853378296,
+    "query_path": "labeled/tiger_268/000033.jpg",
+    "best_reference_path": "labeled/tiger_271/002776.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "000314.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 3,
+    "ap": 0.29166666666666663,
+    "top5": [
+      "271",
+      "267",
+      "268",
+      "244",
+      "264"
+    ],
+    "best_similarity": 0.807948648929596,
+    "query_path": "labeled/tiger_268/000314.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "002831.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.39285714285714285,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "249",
+      "264"
+    ],
+    "best_similarity": 0.8309803009033203,
+    "query_path": "labeled/tiger_268/002831.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "002989.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.45,
+    "top5": [
+      "271",
+      "268",
+      "264",
+      "244",
+      "259"
+    ],
+    "best_similarity": 0.7092257142066956,
+    "query_path": "labeled/tiger_268/002989.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "003621.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.375,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "264",
+      "244"
+    ],
+    "best_similarity": 0.8048856854438782,
+    "query_path": "labeled/tiger_268/003621.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "003906.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.45,
+    "top5": [
+      "271",
+      "268",
+      "244",
+      "267",
+      "264"
+    ],
+    "best_similarity": 0.8875591158866882,
+    "query_path": "labeled/tiger_268/003906.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "004194.jpg",
+    "identity": "268",
+    "predicted": "252",
+    "rank": 4,
+    "ap": 0.18333333333333335,
+    "top5": [
+      "252",
+      "259",
+      "264",
+      "268",
+      "271"
+    ],
+    "best_similarity": 0.6623873114585876,
+    "query_path": "labeled/tiger_268/004194.jpg",
+    "best_reference_path": "labeled/tiger_252/005131.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "004844.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.39285714285714285,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "244",
+      "264"
+    ],
+    "best_similarity": 0.8115964531898499,
+    "query_path": "labeled/tiger_268/004844.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "005000.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.45,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "264",
+      "244"
+    ],
+    "best_similarity": 0.8120912313461304,
+    "query_path": "labeled/tiger_268/005000.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "001214.jpg",
+    "identity": "271",
+    "predicted": "252",
+    "rank": 17,
+    "ap": 0.057870370370370364,
+    "top5": [
+      "252",
+      "259",
+      "249",
+      "264",
+      "250"
+    ],
+    "best_similarity": 0.7551552653312683,
+    "query_path": "labeled/tiger_271/001214.jpg",
+    "best_reference_path": "labeled/tiger_252/001396.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "001451.jpg",
+    "identity": "271",
+    "predicted": "259",
+    "rank": 21,
+    "ap": 0.03888888888888889,
+    "top5": [
+      "259",
+      "267",
+      "252",
+      "6",
+      "250"
+    ],
+    "best_similarity": 0.7543344497680664,
+    "query_path": "labeled/tiger_271/001451.jpg",
+    "best_reference_path": "labeled/tiger_259/004767.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "003333.jpg",
+    "identity": "271",
+    "predicted": "259",
+    "rank": 26,
+    "ap": 0.030086580086580085,
+    "top5": [
+      "259",
+      "267",
+      "252",
+      "250",
+      "238"
+    ],
+    "best_similarity": 0.8091974854469299,
+    "query_path": "labeled/tiger_271/003333.jpg",
+    "best_reference_path": "labeled/tiger_259/004767.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 43,
+    "filename": "003859.jpg",
+    "identity": "271",
+    "predicted": "259",
+    "rank": 14,
+    "ap": 0.058333333333333334,
+    "top5": [
+      "259",
+      "252",
+      "268",
+      "43",
+      "6"
+    ],
+    "best_similarity": 0.654194712638855,
+    "query_path": "labeled/tiger_271/003859.jpg",
+    "best_reference_path": "labeled/tiger_259/002231.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 44,
+    "filename": "004421.jpg",
+    "identity": "34",
+    "predicted": "43",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "43",
+      "34",
+      "39",
+      "12",
+      "223"
+    ],
+    "best_similarity": 0.5204401016235352,
+    "query_path": "labeled/tiger_034/004421.jpg",
+    "best_reference_path": "labeled/tiger_043/001226.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 44,
+    "filename": "004838.jpg",
+    "identity": "39",
+    "predicted": "252",
+    "rank": 2,
+    "ap": 0.5,
+    "top5": [
+      "252",
+      "39",
+      "6",
+      "30",
+      "195"
+    ],
+    "best_similarity": 0.6960012912750244,
+    "query_path": "labeled/tiger_039/004838.jpg",
+    "best_reference_path": "labeled/tiger_252/005131.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 44,
+    "filename": "004509.jpg",
+    "identity": "43",
+    "predicted": "238",
+    "rank": 2,
+    "ap": 0.45,
+    "top5": [
+      "238",
+      "43",
+      "252",
+      "6",
+      "249"
+    ],
+    "best_similarity": 0.601730227470398,
+    "query_path": "labeled/tiger_043/004509.jpg",
+    "best_reference_path": "labeled/tiger_238/002957.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 44,
+    "filename": "000025.jpg",
+    "identity": "66",
+    "predicted": "76",
+    "rank": 2,
+    "ap": 0.5,
+    "top5": [
+      "76",
+      "66",
+      "72",
+      "69",
+      "30"
+    ],
+    "best_similarity": 0.7948663234710693,
+    "query_path": "labeled/tiger_066/000025.jpg",
+    "best_reference_path": "labeled/tiger_076/003655.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 44,
+    "filename": "004714.jpg",
+    "identity": "66",
+    "predicted": "76",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "76",
+      "66",
+      "69",
+      "81",
+      "72"
+    ],
+    "best_similarity": 0.7084490060806274,
+    "query_path": "labeled/tiger_066/004714.jpg",
+    "best_reference_path": "labeled/tiger_076/003655.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 44,
+    "filename": "005003.jpg",
+    "identity": "66",
+    "predicted": "76",
+    "rank": 2,
+    "ap": 0.41666666666666663,
+    "top5": [
+      "76",
+      "66",
+      "72",
+      "69",
+      "0"
+    ],
+    "best_similarity": 0.7065675258636475,
+    "query_path": "labeled/tiger_066/005003.jpg",
+    "best_reference_path": "labeled/tiger_076/003655.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 44,
+    "filename": "003544.jpg",
+    "identity": "69",
+    "predicted": "66",
+    "rank": 2,
+    "ap": 0.5,
+    "top5": [
+      "66",
+      "69",
+      "76",
+      "244",
+      "72"
+    ],
+    "best_similarity": 0.7474651336669922,
+    "query_path": "labeled/tiger_069/003544.jpg",
+    "best_reference_path": "labeled/tiger_066/002336.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 44,
+    "filename": "002447.jpg",
+    "identity": "76",
+    "predicted": "66",
+    "rank": 5,
+    "ap": 0.1736111111111111,
+    "top5": [
+      "66",
+      "69",
+      "81",
+      "244",
+      "76"
+    ],
+    "best_similarity": 0.5905975103378296,
+    "query_path": "labeled/tiger_076/002447.jpg",
+    "best_reference_path": "labeled/tiger_066/002336.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 44,
+    "filename": "003931.jpg",
+    "identity": "76",
+    "predicted": "66",
+    "rank": 3,
+    "ap": 0.3666666666666667,
+    "top5": [
+      "66",
+      "69",
+      "76",
+      "72",
+      "81"
+    ],
+    "best_similarity": 0.726891040802002,
+    "query_path": "labeled/tiger_076/003931.jpg",
+    "best_reference_path": "labeled/tiger_066/002336.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 44,
+    "filename": "004631.jpg",
+    "identity": "76",
+    "predicted": "66",
+    "rank": 3,
+    "ap": 0.325,
+    "top5": [
+      "66",
+      "69",
+      "76",
+      "72",
+      "151"
+    ],
+    "best_similarity": 0.7680605053901672,
+    "query_path": "labeled/tiger_076/004631.jpg",
+    "best_reference_path": "labeled/tiger_066/002336.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 44,
+    "filename": "000707.jpg",
+    "identity": "142",
+    "predicted": "139",
+    "rank": 4,
+    "ap": 0.14,
+    "top5": [
+      "139",
+      "90",
+      "151",
+      "142",
+      "72"
+    ],
+    "best_similarity": 0.6419470310211182,
+    "query_path": "labeled/tiger_142/000707.jpg",
+    "best_reference_path": "labeled/tiger_139/002230.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 44,
+    "filename": "001359.jpg",
+    "identity": "175",
+    "predicted": "223",
+    "rank": 2,
+    "ap": 0.45,
+    "top5": [
+      "223",
+      "175",
+      "39",
+      "264",
+      "195"
+    ],
+    "best_similarity": 0.5236634612083435,
+    "query_path": "labeled/tiger_175/001359.jpg",
+    "best_reference_path": "labeled/tiger_223/001367.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 44,
+    "filename": "003021.jpg",
+    "identity": "175",
+    "predicted": "238",
+    "rank": 6,
+    "ap": 0.12222222222222222,
+    "top5": [
+      "238",
+      "39",
+      "252",
+      "264",
+      "0"
+    ],
+    "best_similarity": 0.556602954864502,
+    "query_path": "labeled/tiger_175/003021.jpg",
+    "best_reference_path": "labeled/tiger_238/002957.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 44,
+    "filename": "001483.jpg",
+    "identity": "244",
+    "predicted": "175",
+    "rank": 4,
+    "ap": 0.15833333333333333,
+    "top5": [
+      "175",
+      "6",
+      "249",
+      "244",
+      "139"
+    ],
+    "best_similarity": 0.46722230315208435,
+    "query_path": "labeled/tiger_244/001483.jpg",
+    "best_reference_path": "labeled/tiger_175/002210.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 44,
+    "filename": "003284.jpg",
+    "identity": "244",
+    "predicted": "249",
+    "rank": 2,
+    "ap": 0.2857142857142857,
+    "top5": [
+      "249",
+      "244",
+      "250",
+      "252",
+      "267"
+    ],
+    "best_similarity": 0.5383267402648926,
+    "query_path": "labeled/tiger_244/003284.jpg",
+    "best_reference_path": "labeled/tiger_249/000339.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 44,
+    "filename": "004354.jpg",
+    "identity": "244",
+    "predicted": "6",
+    "rank": 3,
+    "ap": 0.26666666666666666,
+    "top5": [
+      "6",
+      "139",
+      "244",
+      "249",
+      "250"
+    ],
+    "best_similarity": 0.4453507661819458,
+    "query_path": "labeled/tiger_244/004354.jpg",
+    "best_reference_path": "labeled/tiger_006/001668.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 44,
+    "filename": "004630.jpg",
+    "identity": "244",
+    "predicted": "249",
+    "rank": 8,
+    "ap": 0.06331168831168832,
+    "top5": [
+      "249",
+      "43",
+      "139",
+      "250",
+      "6"
+    ],
+    "best_similarity": 0.5213387608528137,
+    "query_path": "labeled/tiger_244/004630.jpg",
+    "best_reference_path": "labeled/tiger_249/004229.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 44,
+    "filename": "003657.jpg",
+    "identity": "250",
+    "predicted": "238",
+    "rank": 20,
+    "ap": 0.03666666666666667,
+    "top5": [
+      "238",
+      "198",
+      "6",
+      "195",
+      "211"
+    ],
+    "best_similarity": 0.5184313654899597,
+    "query_path": "labeled/tiger_250/003657.jpg",
+    "best_reference_path": "labeled/tiger_238/004727.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 44,
+    "filename": "000780.jpg",
+    "identity": "259",
+    "predicted": "249",
+    "rank": 3,
+    "ap": 0.29166666666666663,
+    "top5": [
+      "249",
+      "264",
+      "259",
+      "244",
+      "252"
+    ],
+    "best_similarity": 0.6554749011993408,
+    "query_path": "labeled/tiger_259/000780.jpg",
+    "best_reference_path": "labeled/tiger_249/000339.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 44,
+    "filename": "001027.jpg",
+    "identity": "259",
+    "predicted": "249",
+    "rank": 2,
+    "ap": 0.45,
+    "top5": [
+      "249",
+      "259",
+      "264",
+      "252",
+      "267"
+    ],
+    "best_similarity": 0.6809793710708618,
+    "query_path": "labeled/tiger_259/001027.jpg",
+    "best_reference_path": "labeled/tiger_249/000339.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 44,
+    "filename": "001470.jpg",
+    "identity": "267",
+    "predicted": "271",
+    "rank": 4,
+    "ap": 0.19166666666666665,
+    "top5": [
+      "271",
+      "268",
+      "244",
+      "267",
+      "264"
+    ],
+    "best_similarity": 0.7875842452049255,
+    "query_path": "labeled/tiger_267/001470.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 44,
+    "filename": "002964.jpg",
+    "identity": "267",
+    "predicted": "264",
+    "rank": 2,
+    "ap": 0.3026315789473684,
+    "top5": [
+      "264",
+      "267",
+      "271",
+      "249",
+      "259"
+    ],
+    "best_similarity": 0.718717098236084,
+    "query_path": "labeled/tiger_267/002964.jpg",
+    "best_reference_path": "labeled/tiger_264/000083.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 44,
+    "filename": "004872.jpg",
+    "identity": "267",
+    "predicted": "264",
+    "rank": 2,
+    "ap": 0.3088235294117647,
+    "top5": [
+      "264",
+      "267",
+      "259",
+      "268",
+      "250"
+    ],
+    "best_similarity": 0.7206717729568481,
+    "query_path": "labeled/tiger_267/004872.jpg",
+    "best_reference_path": "labeled/tiger_264/000083.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 44,
+    "filename": "000033.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 3,
+    "ap": 0.325,
+    "top5": [
+      "271",
+      "267",
+      "268",
+      "264",
+      "244"
+    ],
+    "best_similarity": 0.8493562936782837,
+    "query_path": "labeled/tiger_268/000033.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 44,
+    "filename": "000137.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.45,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "264",
+      "244"
+    ],
+    "best_similarity": 0.7191358804702759,
+    "query_path": "labeled/tiger_268/000137.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 44,
+    "filename": "000314.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "244",
+      "264"
+    ],
+    "best_similarity": 0.8361393213272095,
+    "query_path": "labeled/tiger_268/000314.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 44,
+    "filename": "000409.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "244",
+      "264"
+    ],
+    "best_similarity": 0.8046079874038696,
+    "query_path": "labeled/tiger_268/000409.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 44,
+    "filename": "001173.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.39285714285714285,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "244",
+      "264"
+    ],
+    "best_similarity": 0.7867109179496765,
+    "query_path": "labeled/tiger_268/001173.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 44,
+    "filename": "001452.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "244",
+      "264"
+    ],
+    "best_similarity": 0.809349536895752,
+    "query_path": "labeled/tiger_268/001452.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 44,
+    "filename": "002831.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.45,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "264",
+      "244"
+    ],
+    "best_similarity": 0.8572148084640503,
+    "query_path": "labeled/tiger_268/002831.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 44,
+    "filename": "002989.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.5,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "264",
+      "244"
+    ],
+    "best_similarity": 0.6995818614959717,
+    "query_path": "labeled/tiger_268/002989.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 44,
+    "filename": "003621.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 3,
+    "ap": 0.325,
+    "top5": [
+      "271",
+      "267",
+      "268",
+      "244",
+      "264"
+    ],
+    "best_similarity": 0.8122710585594177,
+    "query_path": "labeled/tiger_268/003621.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 44,
+    "filename": "003906.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "244",
+      "264"
+    ],
+    "best_similarity": 0.8084432482719421,
+    "query_path": "labeled/tiger_268/003906.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 44,
+    "filename": "004194.jpg",
+    "identity": "268",
+    "predicted": "252",
+    "rank": 6,
+    "ap": 0.14583333333333331,
+    "top5": [
+      "252",
+      "238",
+      "271",
+      "244",
+      "259"
+    ],
+    "best_similarity": 0.7230881452560425,
+    "query_path": "labeled/tiger_268/004194.jpg",
+    "best_reference_path": "labeled/tiger_252/005131.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 44,
+    "filename": "004844.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 3,
+    "ap": 0.41666666666666663,
+    "top5": [
+      "271",
+      "267",
+      "268",
+      "264",
+      "244"
+    ],
+    "best_similarity": 0.8056857585906982,
+    "query_path": "labeled/tiger_268/004844.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 44,
+    "filename": "005000.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.45,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "244",
+      "264"
+    ],
+    "best_similarity": 0.8517473936080933,
+    "query_path": "labeled/tiger_268/005000.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 44,
+    "filename": "001214.jpg",
+    "identity": "271",
+    "predicted": "252",
+    "rank": 6,
+    "ap": 0.13392857142857142,
+    "top5": [
+      "252",
+      "264",
+      "259",
+      "249",
+      "244"
+    ],
+    "best_similarity": 0.773224949836731,
+    "query_path": "labeled/tiger_271/001214.jpg",
+    "best_reference_path": "labeled/tiger_252/001396.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 44,
+    "filename": "001451.jpg",
+    "identity": "271",
+    "predicted": "252",
+    "rank": 13,
+    "ap": 0.0804093567251462,
+    "top5": [
+      "252",
+      "259",
+      "238",
+      "198",
+      "264"
+    ],
+    "best_similarity": 0.82950758934021,
+    "query_path": "labeled/tiger_271/001451.jpg",
+    "best_reference_path": "labeled/tiger_252/005131.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 44,
+    "filename": "003333.jpg",
+    "identity": "271",
+    "predicted": "259",
+    "rank": 22,
+    "ap": 0.04131274131274131,
+    "top5": [
+      "259",
+      "252",
+      "238",
+      "244",
+      "264"
+    ],
+    "best_similarity": 0.8371294736862183,
+    "query_path": "labeled/tiger_271/003333.jpg",
+    "best_reference_path": "labeled/tiger_259/004767.jpg"
+  },
+  {
+    "loss": "multi_similarity",
+    "seed": 44,
+    "filename": "003859.jpg",
+    "identity": "271",
+    "predicted": "252",
+    "rank": 8,
+    "ap": 0.11858974358974358,
+    "top5": [
+      "252",
+      "259",
+      "238",
+      "198",
+      "264"
+    ],
+    "best_similarity": 0.7036483287811279,
+    "query_path": "labeled/tiger_271/003859.jpg",
+    "best_reference_path": "labeled/tiger_252/005131.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 42,
+    "filename": "000025.jpg",
+    "identity": "66",
+    "predicted": "69",
+    "rank": 2,
+    "ap": 0.3666666666666667,
+    "top5": [
+      "69",
+      "66",
+      "76",
+      "72",
+      "30"
+    ],
+    "best_similarity": 0.8764296174049377,
+    "query_path": "labeled/tiger_066/000025.jpg",
+    "best_reference_path": "labeled/tiger_069/002377.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 42,
+    "filename": "004714.jpg",
+    "identity": "66",
+    "predicted": "69",
+    "rank": 4,
+    "ap": 0.22619047619047616,
+    "top5": [
+      "69",
+      "76",
+      "30",
+      "66",
+      "72"
+    ],
+    "best_similarity": 0.8662732839584351,
+    "query_path": "labeled/tiger_066/004714.jpg",
+    "best_reference_path": "labeled/tiger_069/003076.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 42,
+    "filename": "005003.jpg",
+    "identity": "66",
+    "predicted": "69",
+    "rank": 2,
+    "ap": 0.375,
+    "top5": [
+      "69",
+      "66",
+      "76",
+      "72",
+      "30"
+    ],
+    "best_similarity": 0.8816428184509277,
+    "query_path": "labeled/tiger_066/005003.jpg",
+    "best_reference_path": "labeled/tiger_069/002377.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 42,
+    "filename": "000787.jpg",
+    "identity": "69",
+    "predicted": "66",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "66",
+      "69",
+      "81",
+      "76",
+      "253"
+    ],
+    "best_similarity": 0.8936538696289062,
+    "query_path": "labeled/tiger_069/000787.jpg",
+    "best_reference_path": "labeled/tiger_066/002336.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 42,
+    "filename": "003544.jpg",
+    "identity": "69",
+    "predicted": "66",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "66",
+      "69",
+      "76",
+      "81",
+      "253"
+    ],
+    "best_similarity": 0.8741389513015747,
+    "query_path": "labeled/tiger_069/003544.jpg",
+    "best_reference_path": "labeled/tiger_066/002336.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 42,
+    "filename": "000492.jpg",
+    "identity": "76",
+    "predicted": "66",
+    "rank": 3,
+    "ap": 0.325,
+    "top5": [
+      "66",
+      "69",
+      "76",
+      "81",
+      "30"
+    ],
+    "best_similarity": 0.9135692715644836,
+    "query_path": "labeled/tiger_076/000492.jpg",
+    "best_reference_path": "labeled/tiger_066/001931.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 42,
+    "filename": "002447.jpg",
+    "identity": "76",
+    "predicted": "81",
+    "rank": 5,
+    "ap": 0.1736111111111111,
+    "top5": [
+      "81",
+      "69",
+      "253",
+      "66",
+      "76"
+    ],
+    "best_similarity": 0.8607295155525208,
+    "query_path": "labeled/tiger_076/002447.jpg",
+    "best_reference_path": "labeled/tiger_081/004331.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 42,
+    "filename": "003931.jpg",
+    "identity": "76",
+    "predicted": "69",
+    "rank": 2,
+    "ap": 0.3666666666666667,
+    "top5": [
+      "69",
+      "76",
+      "66",
+      "81",
+      "30"
+    ],
+    "best_similarity": 0.8944470882415771,
+    "query_path": "labeled/tiger_076/003931.jpg",
+    "best_reference_path": "labeled/tiger_069/003076.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 42,
+    "filename": "004631.jpg",
+    "identity": "76",
+    "predicted": "66",
+    "rank": 3,
+    "ap": 0.26666666666666666,
+    "top5": [
+      "66",
+      "69",
+      "76",
+      "81",
+      "30"
+    ],
+    "best_similarity": 0.9270973801612854,
+    "query_path": "labeled/tiger_076/004631.jpg",
+    "best_reference_path": "labeled/tiger_066/002336.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 42,
+    "filename": "002806.jpg",
+    "identity": "139",
+    "predicted": "151",
+    "rank": 3,
+    "ap": 0.41666666666666663,
+    "top5": [
+      "151",
+      "142",
+      "139",
+      "6",
+      "30"
+    ],
+    "best_similarity": 0.8703875541687012,
+    "query_path": "labeled/tiger_139/002806.jpg",
+    "best_reference_path": "labeled/tiger_151/002470.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 42,
+    "filename": "001483.jpg",
+    "identity": "244",
+    "predicted": "249",
+    "rank": 16,
+    "ap": 0.049533799533799536,
+    "top5": [
+      "249",
+      "34",
+      "142",
+      "139",
+      "252"
+    ],
+    "best_similarity": 0.8253734111785889,
+    "query_path": "labeled/tiger_244/001483.jpg",
+    "best_reference_path": "labeled/tiger_249/000339.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 42,
+    "filename": "003014.jpg",
+    "identity": "244",
+    "predicted": "249",
+    "rank": 9,
+    "ap": 0.08928571428571427,
+    "top5": [
+      "249",
+      "6",
+      "34",
+      "43",
+      "142"
+    ],
+    "best_similarity": 0.8113424777984619,
+    "query_path": "labeled/tiger_244/003014.jpg",
+    "best_reference_path": "labeled/tiger_249/004229.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 42,
+    "filename": "003284.jpg",
+    "identity": "244",
+    "predicted": "249",
+    "rank": 8,
+    "ap": 0.11666666666666667,
+    "top5": [
+      "249",
+      "6",
+      "253",
+      "252",
+      "34"
+    ],
+    "best_similarity": 0.8614732027053833,
+    "query_path": "labeled/tiger_244/003284.jpg",
+    "best_reference_path": "labeled/tiger_249/000339.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 42,
+    "filename": "004354.jpg",
+    "identity": "244",
+    "predicted": "249",
+    "rank": 13,
+    "ap": 0.06439393939393939,
+    "top5": [
+      "249",
+      "6",
+      "142",
+      "139",
+      "34"
+    ],
+    "best_similarity": 0.823721170425415,
+    "query_path": "labeled/tiger_244/004354.jpg",
+    "best_reference_path": "labeled/tiger_249/000339.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 42,
+    "filename": "004577.jpg",
+    "identity": "244",
+    "predicted": "249",
+    "rank": 7,
+    "ap": 0.09401709401709402,
+    "top5": [
+      "249",
+      "34",
+      "6",
+      "142",
+      "253"
+    ],
+    "best_similarity": 0.8268520832061768,
+    "query_path": "labeled/tiger_244/004577.jpg",
+    "best_reference_path": "labeled/tiger_249/004229.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 42,
+    "filename": "004630.jpg",
+    "identity": "244",
+    "predicted": "249",
+    "rank": 15,
+    "ap": 0.04772727272727273,
+    "top5": [
+      "249",
+      "34",
+      "252",
+      "43",
+      "238"
+    ],
+    "best_similarity": 0.8394085764884949,
+    "query_path": "labeled/tiger_244/004630.jpg",
+    "best_reference_path": "labeled/tiger_249/004229.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 42,
+    "filename": "004595.jpg",
+    "identity": "249",
+    "predicted": "264",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "264",
+      "249",
+      "244",
+      "252",
+      "267"
+    ],
+    "best_similarity": 0.8109934329986572,
+    "query_path": "labeled/tiger_249/004595.jpg",
+    "best_reference_path": "labeled/tiger_264/003018.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 42,
+    "filename": "001510.jpg",
+    "identity": "250",
+    "predicted": "252",
+    "rank": 2,
+    "ap": 0.5,
+    "top5": [
+      "252",
+      "250",
+      "259",
+      "264",
+      "249"
+    ],
+    "best_similarity": 0.8693317174911499,
+    "query_path": "labeled/tiger_250/001510.jpg",
+    "best_reference_path": "labeled/tiger_252/005131.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 42,
+    "filename": "003657.jpg",
+    "identity": "250",
+    "predicted": "6",
+    "rank": 29,
+    "ap": 0.027153234175025943,
+    "top5": [
+      "6",
+      "238",
+      "252",
+      "253",
+      "244"
+    ],
+    "best_similarity": 0.7872666120529175,
+    "query_path": "labeled/tiger_250/003657.jpg",
+    "best_reference_path": "labeled/tiger_006/001668.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 42,
+    "filename": "000780.jpg",
+    "identity": "259",
+    "predicted": "264",
+    "rank": 2,
+    "ap": 0.45,
+    "top5": [
+      "264",
+      "259",
+      "252",
+      "249",
+      "244"
+    ],
+    "best_similarity": 0.8989352583885193,
+    "query_path": "labeled/tiger_259/000780.jpg",
+    "best_reference_path": "labeled/tiger_264/003018.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 42,
+    "filename": "001027.jpg",
+    "identity": "259",
+    "predicted": "264",
+    "rank": 2,
+    "ap": 0.45,
+    "top5": [
+      "264",
+      "259",
+      "249",
+      "252",
+      "142"
+    ],
+    "best_similarity": 0.879581093788147,
+    "query_path": "labeled/tiger_259/001027.jpg",
+    "best_reference_path": "labeled/tiger_264/003018.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 42,
+    "filename": "002855.jpg",
+    "identity": "267",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.3125,
+    "top5": [
+      "271",
+      "267",
+      "264",
+      "249",
+      "259"
+    ],
+    "best_similarity": 0.8669142723083496,
+    "query_path": "labeled/tiger_267/002855.jpg",
+    "best_reference_path": "labeled/tiger_271/002776.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 42,
+    "filename": "000033.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.3666666666666667,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "244",
+      "259"
+    ],
+    "best_similarity": 0.9388432502746582,
+    "query_path": "labeled/tiger_268/000033.jpg",
+    "best_reference_path": "labeled/tiger_271/002776.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 42,
+    "filename": "000314.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.45,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "244",
+      "252"
+    ],
+    "best_similarity": 0.9386873841285706,
+    "query_path": "labeled/tiger_268/000314.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 42,
+    "filename": "001452.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.5,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "244",
+      "259"
+    ],
+    "best_similarity": 0.9517905712127686,
+    "query_path": "labeled/tiger_268/001452.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 42,
+    "filename": "002831.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.45,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "244",
+      "252"
+    ],
+    "best_similarity": 0.9400631189346313,
+    "query_path": "labeled/tiger_268/002831.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 42,
+    "filename": "002989.jpg",
+    "identity": "268",
+    "predicted": "267",
+    "rank": 2,
+    "ap": 0.45,
+    "top5": [
+      "267",
+      "268",
+      "271",
+      "252",
+      "259"
+    ],
+    "best_similarity": 0.8874078392982483,
+    "query_path": "labeled/tiger_268/002989.jpg",
+    "best_reference_path": "labeled/tiger_267/002450.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 42,
+    "filename": "003273.jpg",
+    "identity": "268",
+    "predicted": "259",
+    "rank": 2,
+    "ap": 0.41666666666666663,
+    "top5": [
+      "259",
+      "268",
+      "252",
+      "271",
+      "264"
+    ],
+    "best_similarity": 0.8635740280151367,
+    "query_path": "labeled/tiger_268/003273.jpg",
+    "best_reference_path": "labeled/tiger_259/002231.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 42,
+    "filename": "003621.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.3666666666666667,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "244",
+      "252"
+    ],
+    "best_similarity": 0.9274057149887085,
+    "query_path": "labeled/tiger_268/003621.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 42,
+    "filename": "004194.jpg",
+    "identity": "268",
+    "predicted": "252",
+    "rank": 3,
+    "ap": 0.20833333333333331,
+    "top5": [
+      "252",
+      "259",
+      "268",
+      "264",
+      "267"
+    ],
+    "best_similarity": 0.8807862997055054,
+    "query_path": "labeled/tiger_268/004194.jpg",
+    "best_reference_path": "labeled/tiger_252/005131.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 42,
+    "filename": "005000.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.45,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "244",
+      "259"
+    ],
+    "best_similarity": 0.9231343269348145,
+    "query_path": "labeled/tiger_268/005000.jpg",
+    "best_reference_path": "labeled/tiger_271/002776.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 42,
+    "filename": "000324.jpg",
+    "identity": "271",
+    "predicted": "268",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "268",
+      "271",
+      "267",
+      "244",
+      "259"
+    ],
+    "best_similarity": 0.949507474899292,
+    "query_path": "labeled/tiger_271/000324.jpg",
+    "best_reference_path": "labeled/tiger_268/004995.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 42,
+    "filename": "001214.jpg",
+    "identity": "271",
+    "predicted": "252",
+    "rank": 9,
+    "ap": 0.10989010989010989,
+    "top5": [
+      "252",
+      "259",
+      "264",
+      "267",
+      "249"
+    ],
+    "best_similarity": 0.8959940671920776,
+    "query_path": "labeled/tiger_271/001214.jpg",
+    "best_reference_path": "labeled/tiger_252/001396.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 42,
+    "filename": "001451.jpg",
+    "identity": "271",
+    "predicted": "252",
+    "rank": 14,
+    "ap": 0.059027777777777776,
+    "top5": [
+      "252",
+      "259",
+      "250",
+      "267",
+      "264"
+    ],
+    "best_similarity": 0.9061622619628906,
+    "query_path": "labeled/tiger_271/001451.jpg",
+    "best_reference_path": "labeled/tiger_252/005131.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 42,
+    "filename": "002146.jpg",
+    "identity": "271",
+    "predicted": "268",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "268",
+      "271",
+      "267",
+      "244",
+      "259"
+    ],
+    "best_similarity": 0.9259573221206665,
+    "query_path": "labeled/tiger_271/002146.jpg",
+    "best_reference_path": "labeled/tiger_268/004995.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 42,
+    "filename": "003333.jpg",
+    "identity": "271",
+    "predicted": "259",
+    "rank": 15,
+    "ap": 0.060833333333333336,
+    "top5": [
+      "259",
+      "252",
+      "267",
+      "249",
+      "250"
+    ],
+    "best_similarity": 0.9067784547805786,
+    "query_path": "labeled/tiger_271/003333.jpg",
+    "best_reference_path": "labeled/tiger_259/004767.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 42,
+    "filename": "003742.jpg",
+    "identity": "271",
+    "predicted": "268",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "268",
+      "271",
+      "267",
+      "259",
+      "244"
+    ],
+    "best_similarity": 0.938988447189331,
+    "query_path": "labeled/tiger_271/003742.jpg",
+    "best_reference_path": "labeled/tiger_268/004995.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 42,
+    "filename": "003859.jpg",
+    "identity": "271",
+    "predicted": "252",
+    "rank": 14,
+    "ap": 0.060714285714285714,
+    "top5": [
+      "252",
+      "259",
+      "238",
+      "90",
+      "253"
+    ],
+    "best_similarity": 0.8447915315628052,
+    "query_path": "labeled/tiger_271/003859.jpg",
+    "best_reference_path": "labeled/tiger_252/005131.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "000025.jpg",
+    "identity": "66",
+    "predicted": "76",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "76",
+      "66",
+      "69",
+      "72",
+      "30"
+    ],
+    "best_similarity": 0.8983691930770874,
+    "query_path": "labeled/tiger_066/000025.jpg",
+    "best_reference_path": "labeled/tiger_076/003655.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "004714.jpg",
+    "identity": "66",
+    "predicted": "76",
+    "rank": 2,
+    "ap": 0.41666666666666663,
+    "top5": [
+      "76",
+      "66",
+      "69",
+      "72",
+      "30"
+    ],
+    "best_similarity": 0.7863156795501709,
+    "query_path": "labeled/tiger_066/004714.jpg",
+    "best_reference_path": "labeled/tiger_076/003655.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "005003.jpg",
+    "identity": "66",
+    "predicted": "76",
+    "rank": 2,
+    "ap": 0.41666666666666663,
+    "top5": [
+      "76",
+      "66",
+      "69",
+      "72",
+      "142"
+    ],
+    "best_similarity": 0.8875148296356201,
+    "query_path": "labeled/tiger_066/005003.jpg",
+    "best_reference_path": "labeled/tiger_076/003655.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "000785.jpg",
+    "identity": "69",
+    "predicted": "66",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "66",
+      "69",
+      "81",
+      "76",
+      "72"
+    ],
+    "best_similarity": 0.9109773635864258,
+    "query_path": "labeled/tiger_069/000785.jpg",
+    "best_reference_path": "labeled/tiger_066/002336.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "000787.jpg",
+    "identity": "69",
+    "predicted": "66",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "66",
+      "69",
+      "81",
+      "76",
+      "72"
+    ],
+    "best_similarity": 0.9275062084197998,
+    "query_path": "labeled/tiger_069/000787.jpg",
+    "best_reference_path": "labeled/tiger_066/002336.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "000247.jpg",
+    "identity": "76",
+    "predicted": "69",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "69",
+      "76",
+      "66",
+      "81",
+      "72"
+    ],
+    "best_similarity": 0.9214302897453308,
+    "query_path": "labeled/tiger_076/000247.jpg",
+    "best_reference_path": "labeled/tiger_069/002377.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "002447.jpg",
+    "identity": "76",
+    "predicted": "81",
+    "rank": 6,
+    "ap": 0.12916666666666665,
+    "top5": [
+      "81",
+      "66",
+      "69",
+      "90",
+      "244"
+    ],
+    "best_similarity": 0.8303283452987671,
+    "query_path": "labeled/tiger_076/002447.jpg",
+    "best_reference_path": "labeled/tiger_081/004331.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "003931.jpg",
+    "identity": "76",
+    "predicted": "66",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "66",
+      "76",
+      "69",
+      "72",
+      "81"
+    ],
+    "best_similarity": 0.908981204032898,
+    "query_path": "labeled/tiger_076/003931.jpg",
+    "best_reference_path": "labeled/tiger_066/002336.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "004631.jpg",
+    "identity": "76",
+    "predicted": "66",
+    "rank": 2,
+    "ap": 0.41666666666666663,
+    "top5": [
+      "66",
+      "76",
+      "69",
+      "72",
+      "81"
+    ],
+    "best_similarity": 0.9229230880737305,
+    "query_path": "labeled/tiger_076/004631.jpg",
+    "best_reference_path": "labeled/tiger_066/002336.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "002806.jpg",
+    "identity": "139",
+    "predicted": "151",
+    "rank": 3,
+    "ap": 0.26666666666666666,
+    "top5": [
+      "151",
+      "142",
+      "139",
+      "30",
+      "66"
+    ],
+    "best_similarity": 0.9191238880157471,
+    "query_path": "labeled/tiger_139/002806.jpg",
+    "best_reference_path": "labeled/tiger_151/002014.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "001359.jpg",
+    "identity": "175",
+    "predicted": "223",
+    "rank": 3,
+    "ap": 0.24358974358974358,
+    "top5": [
+      "223",
+      "195",
+      "175",
+      "211",
+      "198"
+    ],
+    "best_similarity": 0.7826194763183594,
+    "query_path": "labeled/tiger_175/001359.jpg",
+    "best_reference_path": "labeled/tiger_223/001367.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "001175.jpg",
+    "identity": "195",
+    "predicted": "198",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "198",
+      "195",
+      "211",
+      "223",
+      "81"
+    ],
+    "best_similarity": 0.9459801316261292,
+    "query_path": "labeled/tiger_195/001175.jpg",
+    "best_reference_path": "labeled/tiger_198/002852.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "000360.jpg",
+    "identity": "244",
+    "predicted": "268",
+    "rank": 2,
+    "ap": 0.3214285714285714,
+    "top5": [
+      "268",
+      "244",
+      "271",
+      "267",
+      "253"
+    ],
+    "best_similarity": 0.9116050601005554,
+    "query_path": "labeled/tiger_244/000360.jpg",
+    "best_reference_path": "labeled/tiger_268/004995.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "001483.jpg",
+    "identity": "244",
+    "predicted": "6",
+    "rank": 9,
+    "ap": 0.11858974358974358,
+    "top5": [
+      "6",
+      "249",
+      "139",
+      "142",
+      "34"
+    ],
+    "best_similarity": 0.7974581122398376,
+    "query_path": "labeled/tiger_244/001483.jpg",
+    "best_reference_path": "labeled/tiger_006/001668.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "003014.jpg",
+    "identity": "244",
+    "predicted": "6",
+    "rank": 8,
+    "ap": 0.10795454545454546,
+    "top5": [
+      "6",
+      "139",
+      "249",
+      "253",
+      "142"
+    ],
+    "best_similarity": 0.8255305290222168,
+    "query_path": "labeled/tiger_244/003014.jpg",
+    "best_reference_path": "labeled/tiger_006/001668.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "003284.jpg",
+    "identity": "244",
+    "predicted": "249",
+    "rank": 6,
+    "ap": 0.1736111111111111,
+    "top5": [
+      "249",
+      "6",
+      "253",
+      "34",
+      "139"
+    ],
+    "best_similarity": 0.8075597286224365,
+    "query_path": "labeled/tiger_244/003284.jpg",
+    "best_reference_path": "labeled/tiger_249/004229.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "004354.jpg",
+    "identity": "244",
+    "predicted": "139",
+    "rank": 9,
+    "ap": 0.10238095238095238,
+    "top5": [
+      "139",
+      "6",
+      "253",
+      "249",
+      "142"
+    ],
+    "best_similarity": 0.8296981453895569,
+    "query_path": "labeled/tiger_244/004354.jpg",
+    "best_reference_path": "labeled/tiger_139/002230.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "004577.jpg",
+    "identity": "244",
+    "predicted": "6",
+    "rank": 5,
+    "ap": 0.225,
+    "top5": [
+      "6",
+      "142",
+      "253",
+      "249",
+      "244"
+    ],
+    "best_similarity": 0.8135363459587097,
+    "query_path": "labeled/tiger_244/004577.jpg",
+    "best_reference_path": "labeled/tiger_006/001668.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "004630.jpg",
+    "identity": "244",
+    "predicted": "249",
+    "rank": 14,
+    "ap": 0.058333333333333334,
+    "top5": [
+      "249",
+      "6",
+      "34",
+      "252",
+      "238"
+    ],
+    "best_similarity": 0.8215973377227783,
+    "query_path": "labeled/tiger_244/004630.jpg",
+    "best_reference_path": "labeled/tiger_249/004229.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "004091.jpg",
+    "identity": "249",
+    "predicted": "267",
+    "rank": 2,
+    "ap": 0.45,
+    "top5": [
+      "267",
+      "249",
+      "264",
+      "244",
+      "30"
+    ],
+    "best_similarity": 0.871631383895874,
+    "query_path": "labeled/tiger_249/004091.jpg",
+    "best_reference_path": "labeled/tiger_267/002450.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "004244.jpg",
+    "identity": "249",
+    "predicted": "264",
+    "rank": 2,
+    "ap": 0.3333333333333333,
+    "top5": [
+      "264",
+      "249",
+      "252",
+      "267",
+      "259"
+    ],
+    "best_similarity": 0.8524844646453857,
+    "query_path": "labeled/tiger_249/004244.jpg",
+    "best_reference_path": "labeled/tiger_264/003018.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "004595.jpg",
+    "identity": "249",
+    "predicted": "244",
+    "rank": 3,
+    "ap": 0.3666666666666667,
+    "top5": [
+      "244",
+      "267",
+      "249",
+      "264",
+      "30"
+    ],
+    "best_similarity": 0.8085591793060303,
+    "query_path": "labeled/tiger_249/004595.jpg",
+    "best_reference_path": "labeled/tiger_244/000299.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "003657.jpg",
+    "identity": "250",
+    "predicted": "238",
+    "rank": 28,
+    "ap": 0.028722600151171576,
+    "top5": [
+      "238",
+      "253",
+      "34",
+      "43",
+      "6"
+    ],
+    "best_similarity": 0.8479333519935608,
+    "query_path": "labeled/tiger_250/003657.jpg",
+    "best_reference_path": "labeled/tiger_238/004727.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "000780.jpg",
+    "identity": "259",
+    "predicted": "252",
+    "rank": 8,
+    "ap": 0.10555555555555556,
+    "top5": [
+      "252",
+      "249",
+      "264",
+      "39",
+      "250"
+    ],
+    "best_similarity": 0.8678995370864868,
+    "query_path": "labeled/tiger_259/000780.jpg",
+    "best_reference_path": "labeled/tiger_252/001396.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "001027.jpg",
+    "identity": "259",
+    "predicted": "249",
+    "rank": 7,
+    "ap": 0.15555555555555556,
+    "top5": [
+      "249",
+      "252",
+      "30",
+      "264",
+      "39"
+    ],
+    "best_similarity": 0.8836147785186768,
+    "query_path": "labeled/tiger_259/001027.jpg",
+    "best_reference_path": "labeled/tiger_249/000339.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "003370.jpg",
+    "identity": "264",
+    "predicted": "39",
+    "rank": 2,
+    "ap": 0.5,
+    "top5": [
+      "39",
+      "264",
+      "252",
+      "259",
+      "30"
+    ],
+    "best_similarity": 0.8631671071052551,
+    "query_path": "labeled/tiger_264/003370.jpg",
+    "best_reference_path": "labeled/tiger_039/003002.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "002855.jpg",
+    "identity": "267",
+    "predicted": "264",
+    "rank": 2,
+    "ap": 0.3,
+    "top5": [
+      "264",
+      "267",
+      "249",
+      "271",
+      "268"
+    ],
+    "best_similarity": 0.858454167842865,
+    "query_path": "labeled/tiger_267/002855.jpg",
+    "best_reference_path": "labeled/tiger_264/000083.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "002932.jpg",
+    "identity": "267",
+    "predicted": "252",
+    "rank": 3,
+    "ap": 0.21428571428571427,
+    "top5": [
+      "252",
+      "238",
+      "267",
+      "259",
+      "264"
+    ],
+    "best_similarity": 0.7533879280090332,
+    "query_path": "labeled/tiger_267/002932.jpg",
+    "best_reference_path": "labeled/tiger_252/005131.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "003679.jpg",
+    "identity": "267",
+    "predicted": "264",
+    "rank": 2,
+    "ap": 0.3125,
+    "top5": [
+      "264",
+      "267",
+      "249",
+      "259",
+      "271"
+    ],
+    "best_similarity": 0.8702309131622314,
+    "query_path": "labeled/tiger_267/003679.jpg",
+    "best_reference_path": "labeled/tiger_264/000083.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "004872.jpg",
+    "identity": "267",
+    "predicted": "264",
+    "rank": 2,
+    "ap": 0.2976190476190476,
+    "top5": [
+      "264",
+      "267",
+      "271",
+      "268",
+      "249"
+    ],
+    "best_similarity": 0.8801547884941101,
+    "query_path": "labeled/tiger_267/004872.jpg",
+    "best_reference_path": "labeled/tiger_264/000083.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "004883.jpg",
+    "identity": "267",
+    "predicted": "268",
+    "rank": 3,
+    "ap": 0.20512820512820512,
+    "top5": [
+      "268",
+      "271",
+      "267",
+      "244",
+      "249"
+    ],
+    "best_similarity": 0.9237633943557739,
+    "query_path": "labeled/tiger_267/004883.jpg",
+    "best_reference_path": "labeled/tiger_268/004995.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "000033.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.41666666666666663,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "264",
+      "244"
+    ],
+    "best_similarity": 0.905148983001709,
+    "query_path": "labeled/tiger_268/000033.jpg",
+    "best_reference_path": "labeled/tiger_271/002776.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "000137.jpg",
+    "identity": "268",
+    "predicted": "259",
+    "rank": 3,
+    "ap": 0.26785714285714285,
+    "top5": [
+      "259",
+      "267",
+      "268",
+      "244",
+      "271"
+    ],
+    "best_similarity": 0.8308795690536499,
+    "query_path": "labeled/tiger_268/000137.jpg",
+    "best_reference_path": "labeled/tiger_259/002231.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "002180.jpg",
+    "identity": "268",
+    "predicted": "267",
+    "rank": 2,
+    "ap": 0.3611111111111111,
+    "top5": [
+      "267",
+      "268",
+      "271",
+      "264",
+      "249"
+    ],
+    "best_similarity": 0.878852367401123,
+    "query_path": "labeled/tiger_268/002180.jpg",
+    "best_reference_path": "labeled/tiger_267/002450.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "002831.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.41666666666666663,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "264",
+      "249"
+    ],
+    "best_similarity": 0.9232584238052368,
+    "query_path": "labeled/tiger_268/002831.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "003621.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 3,
+    "ap": 0.225,
+    "top5": [
+      "271",
+      "267",
+      "268",
+      "249",
+      "264"
+    ],
+    "best_similarity": 0.8930240869522095,
+    "query_path": "labeled/tiger_268/003621.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "003906.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.45,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "244",
+      "259"
+    ],
+    "best_similarity": 0.9388712048530579,
+    "query_path": "labeled/tiger_268/003906.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "004194.jpg",
+    "identity": "268",
+    "predicted": "259",
+    "rank": 7,
+    "ap": 0.12142857142857143,
+    "top5": [
+      "259",
+      "264",
+      "252",
+      "244",
+      "238"
+    ],
+    "best_similarity": 0.8752192258834839,
+    "query_path": "labeled/tiger_268/004194.jpg",
+    "best_reference_path": "labeled/tiger_259/004767.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "005000.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.41666666666666663,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "244",
+      "249"
+    ],
+    "best_similarity": 0.907012939453125,
+    "query_path": "labeled/tiger_268/005000.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "000324.jpg",
+    "identity": "271",
+    "predicted": "268",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "268",
+      "271",
+      "244",
+      "267",
+      "264"
+    ],
+    "best_similarity": 0.9269641637802124,
+    "query_path": "labeled/tiger_271/000324.jpg",
+    "best_reference_path": "labeled/tiger_268/004995.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "001214.jpg",
+    "identity": "271",
+    "predicted": "252",
+    "rank": 14,
+    "ap": 0.06620553359683795,
+    "top5": [
+      "252",
+      "249",
+      "259",
+      "250",
+      "264"
+    ],
+    "best_similarity": 0.9089653491973877,
+    "query_path": "labeled/tiger_271/001214.jpg",
+    "best_reference_path": "labeled/tiger_252/001396.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "001451.jpg",
+    "identity": "271",
+    "predicted": "259",
+    "rank": 16,
+    "ap": 0.05148883374689826,
+    "top5": [
+      "259",
+      "252",
+      "264",
+      "267",
+      "249"
+    ],
+    "best_similarity": 0.8948529958724976,
+    "query_path": "labeled/tiger_271/001451.jpg",
+    "best_reference_path": "labeled/tiger_259/004767.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "002146.jpg",
+    "identity": "271",
+    "predicted": "268",
+    "rank": 2,
+    "ap": 0.5,
+    "top5": [
+      "268",
+      "271",
+      "267",
+      "249",
+      "259"
+    ],
+    "best_similarity": 0.9001153707504272,
+    "query_path": "labeled/tiger_271/002146.jpg",
+    "best_reference_path": "labeled/tiger_268/004995.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "003333.jpg",
+    "identity": "271",
+    "predicted": "259",
+    "rank": 23,
+    "ap": 0.03377659574468085,
+    "top5": [
+      "259",
+      "267",
+      "249",
+      "252",
+      "250"
+    ],
+    "best_similarity": 0.9091436862945557,
+    "query_path": "labeled/tiger_271/003333.jpg",
+    "best_reference_path": "labeled/tiger_259/004767.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "003859.jpg",
+    "identity": "271",
+    "predicted": "259",
+    "rank": 13,
+    "ap": 0.06728778467908902,
+    "top5": [
+      "259",
+      "252",
+      "264",
+      "249",
+      "244"
+    ],
+    "best_similarity": 0.8549145460128784,
+    "query_path": "labeled/tiger_271/003859.jpg",
+    "best_reference_path": "labeled/tiger_259/002231.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 43,
+    "filename": "004514.jpg",
+    "identity": "271",
+    "predicted": "267",
+    "rank": 2,
+    "ap": 0.45,
+    "top5": [
+      "267",
+      "271",
+      "268",
+      "249",
+      "264"
+    ],
+    "best_similarity": 0.8795197010040283,
+    "query_path": "labeled/tiger_271/004514.jpg",
+    "best_reference_path": "labeled/tiger_267/002450.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "003250.jpg",
+    "identity": "43",
+    "predicted": "0",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "0",
+      "43",
+      "34",
+      "6",
+      "238"
+    ],
+    "best_similarity": 0.8339328765869141,
+    "query_path": "labeled/tiger_043/003250.jpg",
+    "best_reference_path": "labeled/tiger_000/000841.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "004714.jpg",
+    "identity": "66",
+    "predicted": "76",
+    "rank": 2,
+    "ap": 0.5,
+    "top5": [
+      "76",
+      "66",
+      "69",
+      "72",
+      "253"
+    ],
+    "best_similarity": 0.8609616756439209,
+    "query_path": "labeled/tiger_066/004714.jpg",
+    "best_reference_path": "labeled/tiger_076/003655.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "005003.jpg",
+    "identity": "66",
+    "predicted": "76",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "76",
+      "66",
+      "69",
+      "72",
+      "253"
+    ],
+    "best_similarity": 0.901803731918335,
+    "query_path": "labeled/tiger_066/005003.jpg",
+    "best_reference_path": "labeled/tiger_076/003655.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "000492.jpg",
+    "identity": "76",
+    "predicted": "66",
+    "rank": 2,
+    "ap": 0.3333333333333333,
+    "top5": [
+      "66",
+      "76",
+      "69",
+      "72",
+      "253"
+    ],
+    "best_similarity": 0.9236593842506409,
+    "query_path": "labeled/tiger_076/000492.jpg",
+    "best_reference_path": "labeled/tiger_066/001931.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "002447.jpg",
+    "identity": "76",
+    "predicted": "253",
+    "rank": 5,
+    "ap": 0.20833333333333331,
+    "top5": [
+      "253",
+      "90",
+      "69",
+      "66",
+      "76"
+    ],
+    "best_similarity": 0.8389320373535156,
+    "query_path": "labeled/tiger_076/002447.jpg",
+    "best_reference_path": "labeled/tiger_253/000607.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "003931.jpg",
+    "identity": "76",
+    "predicted": "66",
+    "rank": 2,
+    "ap": 0.3666666666666667,
+    "top5": [
+      "66",
+      "76",
+      "69",
+      "72",
+      "253"
+    ],
+    "best_similarity": 0.9090323448181152,
+    "query_path": "labeled/tiger_076/003931.jpg",
+    "best_reference_path": "labeled/tiger_066/002336.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "004631.jpg",
+    "identity": "76",
+    "predicted": "66",
+    "rank": 2,
+    "ap": 0.3666666666666667,
+    "top5": [
+      "66",
+      "76",
+      "69",
+      "72",
+      "142"
+    ],
+    "best_similarity": 0.9206827282905579,
+    "query_path": "labeled/tiger_076/004631.jpg",
+    "best_reference_path": "labeled/tiger_066/001931.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "002806.jpg",
+    "identity": "139",
+    "predicted": "151",
+    "rank": 2,
+    "ap": 0.3666666666666667,
+    "top5": [
+      "151",
+      "139",
+      "142",
+      "6",
+      "250"
+    ],
+    "best_similarity": 0.8984828591346741,
+    "query_path": "labeled/tiger_139/002806.jpg",
+    "best_reference_path": "labeled/tiger_151/002014.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "003199.jpg",
+    "identity": "142",
+    "predicted": "139",
+    "rank": 2,
+    "ap": 0.5,
+    "top5": [
+      "139",
+      "142",
+      "151",
+      "253",
+      "6"
+    ],
+    "best_similarity": 0.918524980545044,
+    "query_path": "labeled/tiger_142/003199.jpg",
+    "best_reference_path": "labeled/tiger_139/002230.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "001483.jpg",
+    "identity": "244",
+    "predicted": "139",
+    "rank": 11,
+    "ap": 0.07289002557544758,
+    "top5": [
+      "139",
+      "142",
+      "6",
+      "253",
+      "249"
+    ],
+    "best_similarity": 0.7935881614685059,
+    "query_path": "labeled/tiger_244/001483.jpg",
+    "best_reference_path": "labeled/tiger_139/002230.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "003014.jpg",
+    "identity": "244",
+    "predicted": "139",
+    "rank": 8,
+    "ap": 0.09728506787330317,
+    "top5": [
+      "139",
+      "253",
+      "250",
+      "249",
+      "6"
+    ],
+    "best_similarity": 0.7978156208992004,
+    "query_path": "labeled/tiger_244/003014.jpg",
+    "best_reference_path": "labeled/tiger_139/002230.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "003284.jpg",
+    "identity": "244",
+    "predicted": "249",
+    "rank": 6,
+    "ap": 0.13247863247863248,
+    "top5": [
+      "249",
+      "253",
+      "250",
+      "6",
+      "139"
+    ],
+    "best_similarity": 0.8155331015586853,
+    "query_path": "labeled/tiger_244/003284.jpg",
+    "best_reference_path": "labeled/tiger_249/000339.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "004354.jpg",
+    "identity": "244",
+    "predicted": "6",
+    "rank": 5,
+    "ap": 0.12681159420289856,
+    "top5": [
+      "6",
+      "139",
+      "250",
+      "253",
+      "244"
+    ],
+    "best_similarity": 0.8037005662918091,
+    "query_path": "labeled/tiger_244/004354.jpg",
+    "best_reference_path": "labeled/tiger_006/001668.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "004577.jpg",
+    "identity": "244",
+    "predicted": "253",
+    "rank": 8,
+    "ap": 0.1125,
+    "top5": [
+      "253",
+      "139",
+      "249",
+      "6",
+      "250"
+    ],
+    "best_similarity": 0.7716067433357239,
+    "query_path": "labeled/tiger_244/004577.jpg",
+    "best_reference_path": "labeled/tiger_253/004068.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "004630.jpg",
+    "identity": "244",
+    "predicted": "249",
+    "rank": 12,
+    "ap": 0.06226053639846743,
+    "top5": [
+      "249",
+      "250",
+      "43",
+      "253",
+      "12"
+    ],
+    "best_similarity": 0.826528012752533,
+    "query_path": "labeled/tiger_244/004630.jpg",
+    "best_reference_path": "labeled/tiger_249/004229.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "001621.jpg",
+    "identity": "249",
+    "predicted": "264",
+    "rank": 3,
+    "ap": 0.41666666666666663,
+    "top5": [
+      "264",
+      "244",
+      "249",
+      "259",
+      "252"
+    ],
+    "best_similarity": 0.8037457466125488,
+    "query_path": "labeled/tiger_249/001621.jpg",
+    "best_reference_path": "labeled/tiger_264/000083.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "004778.jpg",
+    "identity": "249",
+    "predicted": "244",
+    "rank": 2,
+    "ap": 0.41666666666666663,
+    "top5": [
+      "244",
+      "249",
+      "252",
+      "259",
+      "264"
+    ],
+    "best_similarity": 0.8430848121643066,
+    "query_path": "labeled/tiger_249/004778.jpg",
+    "best_reference_path": "labeled/tiger_244/000299.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "003657.jpg",
+    "identity": "250",
+    "predicted": "238",
+    "rank": 23,
+    "ap": 0.037541528239202655,
+    "top5": [
+      "238",
+      "253",
+      "244",
+      "6",
+      "34"
+    ],
+    "best_similarity": 0.8141766786575317,
+    "query_path": "labeled/tiger_250/003657.jpg",
+    "best_reference_path": "labeled/tiger_238/004727.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "000091.jpg",
+    "identity": "253",
+    "predicted": "244",
+    "rank": 2,
+    "ap": 0.5,
+    "top5": [
+      "244",
+      "253",
+      "90",
+      "259",
+      "198"
+    ],
+    "best_similarity": 0.8752476572990417,
+    "query_path": "labeled/tiger_253/000091.jpg",
+    "best_reference_path": "labeled/tiger_244/004084.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "000780.jpg",
+    "identity": "259",
+    "predicted": "249",
+    "rank": 5,
+    "ap": 0.19090909090909092,
+    "top5": [
+      "249",
+      "252",
+      "6",
+      "264",
+      "259"
+    ],
+    "best_similarity": 0.8718510270118713,
+    "query_path": "labeled/tiger_259/000780.jpg",
+    "best_reference_path": "labeled/tiger_249/000339.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "001027.jpg",
+    "identity": "259",
+    "predicted": "252",
+    "rank": 3,
+    "ap": 0.26666666666666666,
+    "top5": [
+      "252",
+      "249",
+      "259",
+      "264",
+      "6"
+    ],
+    "best_similarity": 0.873946487903595,
+    "query_path": "labeled/tiger_259/001027.jpg",
+    "best_reference_path": "labeled/tiger_252/001396.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "003328.jpg",
+    "identity": "259",
+    "predicted": "252",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "252",
+      "259",
+      "264",
+      "249",
+      "271"
+    ],
+    "best_similarity": 0.8873352408409119,
+    "query_path": "labeled/tiger_259/003328.jpg",
+    "best_reference_path": "labeled/tiger_252/001396.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "002950.jpg",
+    "identity": "264",
+    "predicted": "252",
+    "rank": 2,
+    "ap": 0.3125,
+    "top5": [
+      "252",
+      "264",
+      "30",
+      "43",
+      "259"
+    ],
+    "best_similarity": 0.869378924369812,
+    "query_path": "labeled/tiger_264/002950.jpg",
+    "best_reference_path": "labeled/tiger_252/001396.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "003013.jpg",
+    "identity": "264",
+    "predicted": "252",
+    "rank": 3,
+    "ap": 0.41666666666666663,
+    "top5": [
+      "252",
+      "249",
+      "264",
+      "244",
+      "12"
+    ],
+    "best_similarity": 0.8706562519073486,
+    "query_path": "labeled/tiger_264/003013.jpg",
+    "best_reference_path": "labeled/tiger_252/001396.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "003370.jpg",
+    "identity": "264",
+    "predicted": "252",
+    "rank": 2,
+    "ap": 0.45,
+    "top5": [
+      "252",
+      "264",
+      "249",
+      "12",
+      "271"
+    ],
+    "best_similarity": 0.877602219581604,
+    "query_path": "labeled/tiger_264/003370.jpg",
+    "best_reference_path": "labeled/tiger_252/001396.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "004182.jpg",
+    "identity": "264",
+    "predicted": "259",
+    "rank": 2,
+    "ap": 0.375,
+    "top5": [
+      "259",
+      "264",
+      "12",
+      "252",
+      "249"
+    ],
+    "best_similarity": 0.8563275933265686,
+    "query_path": "labeled/tiger_264/004182.jpg",
+    "best_reference_path": "labeled/tiger_259/004767.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "002471.jpg",
+    "identity": "267",
+    "predicted": "252",
+    "rank": 2,
+    "ap": 0.28846153846153844,
+    "top5": [
+      "252",
+      "267",
+      "259",
+      "253",
+      "244"
+    ],
+    "best_similarity": 0.845458447933197,
+    "query_path": "labeled/tiger_267/002471.jpg",
+    "best_reference_path": "labeled/tiger_252/005131.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "004883.jpg",
+    "identity": "267",
+    "predicted": "268",
+    "rank": 2,
+    "ap": 0.2803030303030303,
+    "top5": [
+      "268",
+      "267",
+      "271",
+      "264",
+      "244"
+    ],
+    "best_similarity": 0.9234746694564819,
+    "query_path": "labeled/tiger_267/004883.jpg",
+    "best_reference_path": "labeled/tiger_268/004995.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "000033.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 3,
+    "ap": 0.325,
+    "top5": [
+      "271",
+      "267",
+      "268",
+      "264",
+      "244"
+    ],
+    "best_similarity": 0.930975079536438,
+    "query_path": "labeled/tiger_268/000033.jpg",
+    "best_reference_path": "labeled/tiger_271/002776.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "000137.jpg",
+    "identity": "268",
+    "predicted": "267",
+    "rank": 2,
+    "ap": 0.5833333333333333,
+    "top5": [
+      "267",
+      "268",
+      "271",
+      "264",
+      "244"
+    ],
+    "best_similarity": 0.8780562281608582,
+    "query_path": "labeled/tiger_268/000137.jpg",
+    "best_reference_path": "labeled/tiger_267/002450.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "000314.jpg",
+    "identity": "268",
+    "predicted": "267",
+    "rank": 2,
+    "ap": 0.45,
+    "top5": [
+      "267",
+      "268",
+      "271",
+      "264",
+      "244"
+    ],
+    "best_similarity": 0.9107321500778198,
+    "query_path": "labeled/tiger_268/000314.jpg",
+    "best_reference_path": "labeled/tiger_267/002450.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "001452.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.45,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "264",
+      "244"
+    ],
+    "best_similarity": 0.9067869186401367,
+    "query_path": "labeled/tiger_268/001452.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "002831.jpg",
+    "identity": "268",
+    "predicted": "267",
+    "rank": 3,
+    "ap": 0.29166666666666663,
+    "top5": [
+      "267",
+      "271",
+      "268",
+      "264",
+      "244"
+    ],
+    "best_similarity": 0.9017685055732727,
+    "query_path": "labeled/tiger_268/002831.jpg",
+    "best_reference_path": "labeled/tiger_267/002450.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "003273.jpg",
+    "identity": "268",
+    "predicted": "259",
+    "rank": 2,
+    "ap": 0.5,
+    "top5": [
+      "259",
+      "268",
+      "244",
+      "252",
+      "271"
+    ],
+    "best_similarity": 0.8471214175224304,
+    "query_path": "labeled/tiger_268/003273.jpg",
+    "best_reference_path": "labeled/tiger_259/002231.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "003621.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 2,
+    "ap": 0.3666666666666667,
+    "top5": [
+      "271",
+      "268",
+      "267",
+      "244",
+      "264"
+    ],
+    "best_similarity": 0.9238344430923462,
+    "query_path": "labeled/tiger_268/003621.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "004194.jpg",
+    "identity": "268",
+    "predicted": "259",
+    "rank": 3,
+    "ap": 0.18333333333333335,
+    "top5": [
+      "259",
+      "252",
+      "268",
+      "238",
+      "244"
+    ],
+    "best_similarity": 0.8460742831230164,
+    "query_path": "labeled/tiger_268/004194.jpg",
+    "best_reference_path": "labeled/tiger_259/004767.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "005000.jpg",
+    "identity": "268",
+    "predicted": "271",
+    "rank": 3,
+    "ap": 0.41666666666666663,
+    "top5": [
+      "271",
+      "267",
+      "268",
+      "244",
+      "264"
+    ],
+    "best_similarity": 0.9259099960327148,
+    "query_path": "labeled/tiger_268/005000.jpg",
+    "best_reference_path": "labeled/tiger_271/000516.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "001214.jpg",
+    "identity": "271",
+    "predicted": "252",
+    "rank": 7,
+    "ap": 0.12878787878787878,
+    "top5": [
+      "252",
+      "259",
+      "264",
+      "249",
+      "267"
+    ],
+    "best_similarity": 0.9043208360671997,
+    "query_path": "labeled/tiger_271/001214.jpg",
+    "best_reference_path": "labeled/tiger_252/001396.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "001451.jpg",
+    "identity": "271",
+    "predicted": "252",
+    "rank": 18,
+    "ap": 0.05119047619047619,
+    "top5": [
+      "252",
+      "259",
+      "238",
+      "267",
+      "249"
+    ],
+    "best_similarity": 0.9014822244644165,
+    "query_path": "labeled/tiger_271/001451.jpg",
+    "best_reference_path": "labeled/tiger_252/005131.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "002146.jpg",
+    "identity": "271",
+    "predicted": "268",
+    "rank": 2,
+    "ap": 0.5,
+    "top5": [
+      "268",
+      "271",
+      "264",
+      "267",
+      "244"
+    ],
+    "best_similarity": 0.8793371319770813,
+    "query_path": "labeled/tiger_271/002146.jpg",
+    "best_reference_path": "labeled/tiger_268/002937.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "003333.jpg",
+    "identity": "271",
+    "predicted": "259",
+    "rank": 22,
+    "ap": 0.03689024390243903,
+    "top5": [
+      "259",
+      "252",
+      "249",
+      "238",
+      "253"
+    ],
+    "best_similarity": 0.9248304963111877,
+    "query_path": "labeled/tiger_271/003333.jpg",
+    "best_reference_path": "labeled/tiger_259/004767.jpg"
+  },
+  {
+    "loss": "proxy_anchor",
+    "seed": 44,
+    "filename": "003859.jpg",
+    "identity": "271",
+    "predicted": "252",
+    "rank": 11,
+    "ap": 0.0900735294117647,
+    "top5": [
+      "252",
+      "259",
+      "238",
+      "12",
+      "264"
+    ],
+    "best_similarity": 0.8437435626983643,
+    "query_path": "labeled/tiger_271/003859.jpg",
+    "best_reference_path": "labeled/tiger_252/005131.jpg"
+  }
+]

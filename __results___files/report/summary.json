@@ -1,0 +1,50 @@
+[
+  {
+    "loss": "triplet_hard",
+    "runs": 3,
+    "rank1_mean": 0.881036939722323,
+    "rank1_std": 0.014110012986513673,
+    "rank5_mean": 0.9763808722142056,
+    "rank5_std": 0.007796422211007825,
+    "map_mean": 0.8165908764574391,
+    "map_std": 0.011324904549738736,
+    "total_train_seconds_mean": 172.46961700166665,
+    "total_train_seconds_std": 30.57856583476566,
+    "seconds_per_batch_mean": 0.12140436314104071,
+    "seconds_per_batch_std": 0.00048108471049302206,
+    "peak_allocated_vram_gb_mean": 0.9351992607116699,
+    "peak_allocated_vram_gb_std": 0.0
+  },
+  {
+    "loss": "multi_similarity",
+    "runs": 3,
+    "rank1_mean": 0.8342961874067042,
+    "rank1_std": 0.015067920982059264,
+    "rank5_mean": 0.9753756540877753,
+    "rank5_std": 0.0037042920419185473,
+    "map_mean": 0.7736805492195583,
+    "map_std": 0.010271182195107913,
+    "total_train_seconds_mean": 268.2219704549996,
+    "total_train_seconds_std": 20.463248723941156,
+    "seconds_per_batch_mean": 0.12055431282854628,
+    "seconds_per_batch_std": 0.0009135832832145035,
+    "peak_allocated_vram_gb_mean": 0.9351992607116699,
+    "peak_allocated_vram_gb_std": 0.0
+  },
+  {
+    "loss": "proxy_anchor",
+    "runs": 3,
+    "rank1_mean": 0.9076368407785519,
+    "rank1_std": 0.02197556478854826,
+    "rank5_mean": 0.9798974594429138,
+    "rank5_std": 0.005965006097843113,
+    "map_mean": 0.8429342342142284,
+    "map_std": 0.014296862974325218,
+    "total_train_seconds_mean": 170.14058264499954,
+    "total_train_seconds_std": 22.908549898955194,
+    "seconds_per_batch_mean": 0.12380786779444648,
+    "seconds_per_batch_std": 0.0018387598907475364,
+    "peak_allocated_vram_gb_mean": 0.9347592989603678,
+    "peak_allocated_vram_gb_std": 9.938404425499672e-05
+  }
+]
