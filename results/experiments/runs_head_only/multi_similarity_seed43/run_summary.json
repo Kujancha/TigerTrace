@@ -1,0 +1,10 @@
+{
+  "loss": "multi_similarity",
+  "seed": 43,
+  "epochs": 16,
+  "best_epoch": 8,
+  "best_val_map": 0.9095826929868568,
+  "total_train_seconds": 243.76832877699985,
+  "total_validation_seconds": 73.41696183000067,
+  "manifest_sha256": "1d36829fb97818c2d29642d3f06bcad6ae5dace786082677d2d00c1e39a4aeb0"
+}

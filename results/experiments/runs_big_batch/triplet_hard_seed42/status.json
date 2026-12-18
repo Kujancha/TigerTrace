@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "loss": "triplet_hard",
+  "seed": 42,
+  "epochs": 18,
+  "best_epoch": 10,
+  "best_val_map": 0.8304643762601959,
+  "total_train_seconds": 1225.4640375290028,
+  "total_validation_seconds": 81.57454917299856,
+  "manifest_sha256": "1d36829fb97818c2d29642d3f06bcad6ae5dace786082677d2d00c1e39a4aeb0"
+}

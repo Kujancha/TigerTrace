@@ -1,0 +1,4 @@
+split,identity,gallery_path,query_path,dhash_distance
+val,247,labeled/tiger_247/002962.jpg,labeled/tiger_247/003883.jpg,3
+test,244,labeled/tiger_244/000299.jpg,labeled/tiger_244/001116.jpg,4
+test,250,labeled/tiger_250/002113.jpg,labeled/tiger_250/003597.jpg,4

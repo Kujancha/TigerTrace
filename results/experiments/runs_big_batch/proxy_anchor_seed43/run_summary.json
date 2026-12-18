@@ -1,0 +1,10 @@
+{
+  "loss": "proxy_anchor",
+  "seed": 43,
+  "epochs": 9,
+  "best_epoch": 1,
+  "best_val_map": 0.8488034200156241,
+  "total_train_seconds": 602.5222347149993,
+  "total_validation_seconds": 40.55817616500099,
+  "manifest_sha256": "1d36829fb97818c2d29642d3f06bcad6ae5dace786082677d2d00c1e39a4aeb0"
+}
