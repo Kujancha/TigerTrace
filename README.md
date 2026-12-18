@@ -2,7 +2,7 @@
 
 **A comparative study of metric-learning loss functions for individual tiger identification.**
 
-This project evaluates **Batch-Hard Triplet Loss**, **Multi-Similarity Loss**, and **Proxy Anchor Loss** using a fine-tuned Vision Transformer (ViT-Base). Each model learns 128-dimensional embeddings for image retrieval: photographs of the same tiger should have similar embeddings, while different individuals should be distinguishable.
+This project evaluates **Batch-Hard Triplet Loss**, **Multi-Similarity Loss**, and **Proxy Anchor Loss** using a fine-tuned Vision Transformer (ViT-Base). Each model learns 128-dimensional embeddings for image retrieval: photographs of the same tiger should have similar embeddings, while different individuals should be distinguishable.This is an extension of our minor project.
 
 The experiments share a fixed identity-disjoint dataset split, evaluation protocol, and training configuration. Each loss is evaluated across three random seeds. The repository also includes a local Gradio application for identifying and registering tigers against a persistent reference gallery.
 
