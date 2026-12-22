@@ -185,62 +185,35 @@ Use `python run.py compare` without `--examples` if only regenerated tables/plot
 
 The optional Gradio app provides an interactive way to query a local reference database, inspect matches, register new images, and run identification on a directory of photographs. It uses the same trained `TigerViT` architecture and preprocessing as the experiment pipeline; **launching the demo does not retrain the model or alter the research results**.
 
-The interface follows the original Tiger Identification demo's minimalist dark design and is organized into four tabs: **Setup**, **Identify**, **Batch**, and **Info**.
-
 ### Launch
 
-Install Gradio in the same environment as the project:
+Install Gradio in the same environment as the project, then start the demo from the repository root:
 
 ```powershell
 python -m pip install "gradio>=6,<7"
+python demo.py
 ```
 
-From the repository root, launch the demo with an existing `best.pt` checkpoint:
+The app opens at [http://127.0.0.1:7860](http://127.0.0.1:7860). It is bound to this computer, creates no public link, and works without internet access.
 
-```powershell
-python demo.py --checkpoint artifacts/runs/proxy_anchor_seed42/best.pt
-```
+By default it loads `results/experiments/runs_head_only/proxy_anchor_seed43/best.pt` (Proxy Anchor, seed with its best validation score). Use `--checkpoint PATH` for another model, `--device cpu` to force CPU, `--port 7861` if the port is taken, and `--no-browser` to stop it opening a window. Only load checkpoints you trust.
 
-Gradio opens locally at [http://127.0.0.1:7860](http://127.0.0.1:7860). Use `--device cpu` to force CPU inference or `--port 7861` if the default port is occupied. The server is bound to `127.0.0.1` and does not create a public sharing link. Only load checkpoints you trust.
+Each model gets its own SQLite gallery in `artifacts/demo/`. On first launch, if the images prepared by `python run.py prepare --train-only` are in `artifacts/prepared/train/`, the 66 test-gallery references are imported automatically. The manifest is read from `artifacts/experiment/manifest.json`, or from `results/experiments/experiment/manifest.json` if that does not exist, and must match the checkpoint.
 
-### Setup: load or build the reference database
+### Tabs
 
-The application stores registered identities, reference images, and normalized embeddings in a SQLite database at:
-
-```text
-artifacts/demo/gallery.sqlite3
-```
-
-The database persists between launches. **Load Existing Database** refreshes its inventory; it does not import or recompute embeddings. For a new database, choose a **Reference source** and click **Build Database from Images**:
-
-| Reference source | Images imported |
-|---|---|
-| `test-gallery` (default) | Gallery-role images from the custom held-out split; query-role images are excluded |
-| `train` | Labeled training images from the experiment split |
-
-Imports use `artifacts/experiment/manifest.json` and images stored under `artifacts/prepared/train/`. The manifest must match the manifest associated with the checkpoint. This workflow **does not scan arbitrary `data/reference/` identity folders** as the original project did.
-
-You can enter comma-separated exact identities in **IDs to withhold (optional)** before importing. This is useful for a known-versus-unknown demonstration. The import is additive; choosing a different source does not clear existing records. If an identity is already registered, it cannot be withheld retroactively without first deleting it or starting a fresh database.
-
-The **Setup** tab also shows the current identity inventory. To remove a tiger, choose its ID, tick the deletion confirmation, and click **Delete Tiger**. This removes its gallery records, not the source dataset files.
-
-### Identify: match and register a tiger
-
-In the **Identify** tab, upload a cropped tiger photograph and click **Identify**. The application extracts a 128-dimensional embedding, compares it with registered references using cosine similarity, and takes the **highest score per identity**. It displays the three strongest distinct candidates in the result text, plus an expandable gallery of their best reference images.
-
-When the leading score is at least **0.96**, the result is **MATCH FOUND** and the reference photographs of that identity appear below the result. Otherwise the app displays **NEW TIGER DETECTED**. This means only that **no registered identity passed the threshold**; it is not proof that the animal is new.
-
-To register the uploaded photograph, enter a **Tiger name / ID**, review the results, tick the confirmation checkbox, and click **Add Tiger to Database**. An existing ID receives an additional reference image; an unused ID creates a new identity. The application skips exact duplicate images and rejects conflicting labels. Enrollment updates the SQLite gallery only; it does not update model weights.
-
-### Batch: identify a directory of images
-
-The **Batch** tab runs the same embedding and matching procedure on supported image files under a local directory, including subdirectories. The default query path is `data/test`, which you can change in the interface. Click **Run Batch** to see the predicted identity (or **NEW TIGER**) and cosine similarity for each image. Individual files that cannot be processed are reported as errors rather than stopping the whole batch.
+- **Identify:** upload a cropped tiger photo, or press **Try a registered tiger** / **Try an unknown tiger** for a random held-out photo. The result shows the verdict, the three closest tigers with their scores, and the dataset label when it is known. **Register this photo** adds a reference or a new tiger; it does not retrain the model.
+- **Batch:** identify every photo in a local folder.
+- **Gallery:** see registered tigers, import references (optionally leaving out some IDs), or delete a tiger. A deleted test tiger becomes an unknown one, which is handy for demonstrations.
+- **About:** how it works, results and caveats.
 
 ### Threshold and evaluation caveats
 
-The demo uses a **fixed cosine-similarity threshold of 0.96**, restored from the original interface. This threshold is *not calibrated for the new model or its loss functions*. The displayed percentages represent cosine similarities, **not confidence probabilities**. Different loss functions may produce different score distributions even when they use the same embedding dimension.
+A match is reported when the best cosine similarity reaches the threshold; otherwise the tiger is reported as possibly new. Similarity scales differ between losses, so the default depends on the model: **0.79** for Triplet, **0.72** for Multi-Similarity and **0.89** for Proxy Anchor. The slider changes it live.
 
-For a meaningful unknown-identity experiment, use a fresh database and import `test-gallery` while withholding one or more held-out IDs. Query a separate image of a registered tiger, then one from a withheld identity. If you register that identity, evaluate it with a **different** photograph. An exact registered-image query is flagged as a self-match and must not be treated as independent evidence of recognition performance.
+These defaults come from `python analysis/demo_thresholds.py`, which uses the **test** tigers. They are demo settings, not calibrated operating points. Even on those tigers they accept only 72-78% of registered tigers correctly and wrongly accept 12-22% of unknown ones. Scores are similarities, **not probabilities**. A real evaluation of unknown-tiger detection would need separate identities for choosing and testing the threshold.
+
+A photo that is already a reference is flagged as a self-match and is not evidence of accuracy.
 
 The gallery is a mutable demonstration database, separate from the fixed train/validation/test experiment. Use the evaluation pipeline—not the demo's threshold decisions—for Rank-1, mAP, CMC, and comparative loss-function results. Calibrating an unknown-detection threshold would require validation identities divided into known and withheld groups, with false-accept and false-reject rates reported.
 

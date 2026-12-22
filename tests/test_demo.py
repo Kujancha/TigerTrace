@@ -9,7 +9,14 @@ from unittest.mock import patch
 
 import numpy as np
 from PIL import Image
-from tiger_reid.demo import Gallery, Encoder, build_app
+from tiger_reid.demo import (
+    THRESHOLDS,
+    Encoder,
+    Gallery,
+    build_app,
+    default_threshold,
+    result_card,
+)
 
 
 class FakeEncoder:
@@ -147,20 +154,52 @@ class DemoTests(unittest.TestCase):
     )
     def test_gradio_build_and_callbacks(self):
         app = build_app(self.gallery, self.root / "manifest.json", self.root)
-        functions = [item.fn for item in app.fns.values() if item.fn]
-        save = next(
-            fn
-            for fn in functions
-            if getattr(fn, "__wrapped__", None) and fn.__wrapped__.__name__ == "do_save"
-        )
-        result = save(self.red, "A", "New tiger", True)
-        self.assertEqual(result[1], [["A", 1]])
-        self.assertFalse(result[-1])
-        predict = next(
-            fn
-            for fn in functions
+        self.addCleanup(app.close)
+        callbacks = {
+            fn.__wrapped__.__name__: fn
+            for fn in (item.fn for item in app.fns.values())
             if getattr(fn, "__wrapped__", None)
-            and fn.__wrapped__.__name__ == "identify"
-        )
-        self.assertIn("Candidate match: A", predict(self.red, 0.6)[0])
-        app.close()
+        }
+        result = callbacks["save_reference"](self.red, "A", True)
+        self.assertEqual(result[2], [["A", 1]])
+        self.assertFalse(result[-1])
+        state, card, candidates, references = callbacks["identify_photo"](self.red, 0.6)
+        self.assertIn("Match found", card)
+        self.assertIn("self-match", card)
+        self.assertEqual((len(candidates), len(references)), (1, 1))
+        # The slider re-reads the stored scores without another model run.
+        self.assertIn("No confident match", result_card(state, 1.01))
+        self.red.save(self.root / "photo.png")
+        summary, table = callbacks["batch_identify"](str(self.root), 0.6)
+        self.assertEqual([row[1:3] for row in table], [["Match", "A"]])
+
+    def test_threshold_follows_the_loss(self):
+        for loss, expected in THRESHOLDS.items():
+            self.encoder.config = {"loss": loss}
+            self.assertEqual(default_threshold(self.encoder), expected)
+        self.assertEqual(len(set(THRESHOLDS.values())), 3)
+
+    def test_card_reports_ground_truth_honestly(self):
+        def card(truth, registered, threshold, checkable=True, self_match=False):
+            rows = [[1, "A", 0.9], [2, "B", 0.4]]
+            return result_card(
+                dict(
+                    rows=rows,
+                    truth=truth,
+                    registered=registered,
+                    checkable=checkable,
+                    self_match=self_match,
+                ),
+                threshold,
+            )
+
+        self.assertIn("Correct.", card("A", True, 0.8))
+        self.assertIn("Wrong tiger.", card("B", True, 0.8))
+        self.assertIn("Missed", card("A", True, 0.95))
+        self.assertIn("Wrong: this tiger is not registered", card("Z", False, 0.8))
+        self.assertIn("Correct: this tiger is not", card("Z", False, 0.95))
+        self.assertNotIn("Dataset label", card(None, False, 0.8))
+        self.assertIn("Cannot be checked", card("Z", False, 0.8, checkable=False))
+        own = card("Z", False, 0.8, self_match=True)
+        self.assertIn("self-match", own)
+        self.assertNotIn("Wrong", own)

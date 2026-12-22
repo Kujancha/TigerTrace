@@ -11,7 +11,6 @@
 *.tar.gz
 *.tgz
 *.zip
-docs/
 # Generated work, models and feature stores.
 /artifacts/
 /prepared/
@@ -38,6 +37,7 @@ venv/
 htmlcov/
 build/
 dist/
+docs/
 .env
 .vscode/
 .idea/

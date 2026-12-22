@@ -145,7 +145,7 @@ Freezing the backbone **clearly helped Triplet and Multi-Similarity**; for Proxy
 | Multi-Similarity | 0.69 | 0.20 | 0.49 |
 | Proxy Anchor | 0.89 | 0.68 | 0.21 |
 
-The losses produce very differently shaped embedding spaces. **The pair-based losses (Triplet, Multi-Similarity) spread tigers across the sphere,** with different tigers close to orthogonal. **Proxy Anchor packs every tiger into a narrow cone,** with high similarity even between different tigers. Yet retrieval accuracy is the same, because identification depends only on which gallery image ranks *highest*, not on the absolute similarity. One practical consequence: **a fixed "is this a known tiger?" threshold would have to be set separately for each loss.** The demo's 0.96 threshold is not calibrated for any of these models.
+The losses produce very differently shaped embedding spaces. **The pair-based losses (Triplet, Multi-Similarity) spread tigers across the sphere,** with different tigers close to orthogonal. **Proxy Anchor packs every tiger into a narrow cone,** with high similarity even between different tigers. Yet retrieval accuracy is the same, because identification depends only on which gallery image ranks *highest*, not on the absolute similarity. One practical consequence: **a fixed "is this a known tiger?" threshold would have to be set separately for each loss.** The demo therefore uses a different default for each loss; these were set on the test tigers and are not calibrated.
 
 ---
 
